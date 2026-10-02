@@ -1,0 +1,55 @@
+
+
+17.07.2026
+Generall overall budget
+Max. ~650€
+Server rack (refurbished)
+    • R-TEC E-NWS4288       42HE
+    • 90€ - orig. ~ 1.200€
+I have selected this server rack, because it has enough space to actually wire the components you have inside. It is big and has enough room to fit lots of server, which can be expanded in the future.
+Access point
+    • UbiQuiti UniFi 6 Lite
+    • 70€ - orig. ~ 140€
+This was a hard call. The candidates to be picked from were „MikroTik RouterBOARD cAP ax“, „UbiQuiti UniFi 6 Lite“, „TP-Link omada eap610 or eap650“.
+The reason i have selected the UbiQuiti is because it is faster to setup at the start. Altough you have a lot more possibilities with MikroTik, i think this was a better starting point at this point of time.
+The other reason why i did not buy a TP-Link, was because in my opinion it is not as durable and enterprise as the UbiQuiti.
+Servers
+    • Dell PowerEdge R710 2U Rackserver
+    • Specs:
+        ◦ 2x Intel Xeon E5640 @ 2,66 GHz
+        ◦ 96 GB DDR3 ECC Registered RAM (1333MHz)
+        ◦ 870 W Hot-Swap PSU (80 Plus Silver)
+        ◦ DVD-Bluray
+        ◦ 5x 2,5“ Dell SAS hard drives
+        ◦ PCIe Cards:
+            ▪ Intel PRO/1000 PT Dual Port Gigabit Ethernet (2× RJ45) 
+            ▪ LSI SAS9200-8i SAS/SATA HBA (2× Mini-SAS SFF-8087) 
+            ▪ QLogic QLE2460 Fibre Channel HBA (SFP) 
+    • Dell PowerEdge R710 2U Rackserver
+    • Specs:
+        ◦ 2x Xeon E5540
+        ◦ 64 GB DDR3 ECC Registered RAM (1333MHz)
+    • 1x 90€ + 25€ Shipping – orign. ~ 350€
+    • 1x 90€ + 25€ Shipping – orign. ~ 280€
+I have found these also refurbished. I have chosen Dell because it just was in the price range and it has been very hard to find Server which do not cost a bunch.
+These Server are already kind of out dated, but they are still operable and are running fine. I think it is enough for my use-cases (Vms, NAS, ...).
+Switch
+    • HP procurve Gigabit Switch 48port JG927A HP 1920-48G
+    • 80€ - orign. 630€ (refurbished 95€)
+This was actually one of the buys that i regret. First of all it does not have PoE. This means i cant really connect the Access Point, Cameras, Raspberry Pis, or any other device with IEEE 802.3 which makes me sad. But most importantly you learn from mistakes.
+
+02.10.2026
+
+I have made some buys and changes to my setup in the past few months. With a few mistakes of course...
+
+Server rack changes:
+Drilled holes at the bottom to fit four heavy-duty casters for easy access to the back of the server rack if needed.
+
+I have ordered the *Tecmojo 2U Server Rack Deep Extension 151.5mm* (15€ x 2) from amazon to fit my 2 server. Nevertheless, they still don't fit. It has to do with the depth of my Server Rack.
+New insight I got, my server rack turns out to be a networking rack?! Well, there is not much room, as the Servers are about 8,64 cm High, 44,31 cm wide and have a depth of 68,07 cm.
+For now they are stacked on top of each other at the bottom, where the UPS should be in the near future. This just gives me time to think how I can solve my problem, but still keep my project going.
+As for the Firewalls I have bought two *Fujitsu Esprimo C720* (25€ x 2), these will implement the *Network card CISCO 74-10521-01 A0 QUAD PORT 1Gbps PCI-Ex4* (50€ x 2).
+
+Note that everything I have bought is refurbished and that's the reason for low cost components.
+
+Luckily I have found two old *Samsung Monitors* for free where Analyzed data can be displayed inside the network rack with Grafana. 

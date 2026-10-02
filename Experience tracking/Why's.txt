@@ -1,0 +1,42 @@
+General Overview (My Home Lab)
+The what is this all about?
+Well I want to independent from other 3rd party providers. This means, no Google Cloud, no Netflix, no YouTube Ads.
+This has to do with the fact that I am in the field of IT and I want privacy and also to save up some little money on the long run. I know that some providers tell you what is being protocoled and what is not, but we can not see the whole truth.
+Well, I have though about this project and there are some things I want to implement.
+With some of them being:
+    • Firewall
+        ◦ Why? – The policies that I design are mostly for better security. This gives me better insight on what happens in the connection between my whole home and the World Wide Web (WWW)
+    • NAS (Network Attached Storage)
+        ◦ Why – For data to be accessed by anyone in my household or friends.
+    • VPN (Virtual Private Network)
+        ◦ Why – So that I can analyze or just take a look at what is going on at home maybe on some dashboards. Also have access to my home from anywhere
+    • AdBlocker (Pi-hole/AdGuard)
+        ◦ Why – stop annoying ads
+    • A streaming platform
+        ◦ Why – get away from Netflix and not be dependent on any other streaming platform, what anywhere, anytime, anything.
+    • Password manager (Vaultwarden)
+        ◦ Why – check your passwords anywhere without them being saved inside the cloud/3rd party.
+    • Host a small Website 
+        ◦ Why – just for fun
+    • BTC miner
+        ◦ Why – Because I want a small Bitcoin miner view/dashboard somewhere
+    • Vms (Virtual Machines)
+        ◦ Why – Vms are powerfull and have a lot of usecases for example.
+            ▪ Run Windows/Linux/MacOS distribution systems for testing
+            ▪ Run Docker
+    • “AI” (Ollama)
+        ◦ Why – I then can connect Ollama with 3rd party software like Google Calender, or E-Mails and let it perform some actions (Categorize and so on)
+    • PV Modules to keep green energy aspect
+Key aspects to notice
+The whole infrastructure has some requirements that I have set and I think are worth the time and hustle.
+    • Resilience: VRRP
+    • Secure Data, prevent Breaches On premises (Locks, good passwords)
+    • Secure Data, prevent Breaches from outside (Firewall, not open ports)
+    • Split guest and trusted network.
+    • Backups/snapshot of software/machines
+    • Keep in mind IoT (Internet of things) components, eg. outside cameras, fridge…
+    • UPS (Uninterruptible Power Supply) to shutdown all systems in critical situation
+Why do I do this?
+First, this is a project and I want to level my skills. The second point is that IT infrastructure at home is substantial, because it helps to prevent attackers from breaching in from the technical aspect.
+
+And it's very FUN! :)

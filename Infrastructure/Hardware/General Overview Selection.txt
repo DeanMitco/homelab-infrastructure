@@ -53,3 +53,13 @@ As for the Firewalls I have bought two *Fujitsu Esprimo C720* (25€ x 2), these
 Note that everything I have bought is refurbished and that's the reason for low cost components.
 
 Luckily I have found two old *Samsung Monitors* for free where Analyzed data can be displayed inside the network rack with Grafana. 
+
+08.10.2026
+Today my 2x Network cards from cisco (74-10521-01 A0 Quad Port 1Gbps PCIE-ex4) have arrived. I have installed one inside the Fujitsu PC, but the bracket is too long. 
+In the Pictures it was pretty clear that the bracket would be too long and i would have to buy a smaller one, but that does't hold me back from just cutting it smaller. (not smoothest way)
+But I solved the problem and the lid can close nicely. Next are the RJ45 cables from my router to the Firewalls and then to the Switch. Also the Guest-VLAN and the IoT-VLAN will be configured.
+This architecture stack offers HA (Hight Availability) with OPNsense Protocol (CARP-Common Address Redundancy Protocol). That is the reason fro the 4x Ports.
+
+1. Port - CARP, 2. Port - WAN, 3. Guest-VLAN, 4. IoT-VLAN
+
+In the next days it's time to configure and set up my infrastructure to be running with firewalls.

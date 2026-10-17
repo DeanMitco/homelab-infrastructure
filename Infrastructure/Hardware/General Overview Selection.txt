@@ -63,3 +63,19 @@ This architecture stack offers HA (Hight Availability) with OPNsense Protocol (C
 1. Port - CARP, 2. Port - WAN, 3. Guest-VLAN, 4. IoT-VLAN
 
 In the next days it's time to configure and set up my infrastructure to be running with firewalls.
+
+17.10.2026
+Yesterday I have dug a little bit through some switches with PoE IEE 802.3 on the internet. PoE was one of my ideas to save on hardware when installing the „UbiQuiti UniFi 6 Lite“.
+As a result of that, when having PoE the standard PoE injector is not needed anymore. Also this gives me flexibility with Raspberry pis and surveilance cameras.
+Nevertheless, I had some requirements regarding the switch.
+
+    • Has to have over 4 ports of PoE
+    • Must have 1Gbps throughput rate
+    • Price should be acceptable
+
+What I have found was a used „Netgear GS308EP“ for 45€. It has 8 PoE+ which is a plus ;) and that 1Gbps is also given.
+
+Now, because I have 2 switches there has to be a router. For me it was important that the router has a capacity throughput of at least 1Gbps.
+Luckily I have found a used „MikroTik RouterBOARD hEX S RB760iGS“ for only 39€. Which was totaly worth it. The router even has a SFP-Port, so upgrading won't be a problem.
+
+Also, the order of 100m of Ethernet cable is made and will shortly arrive to connect everything together.

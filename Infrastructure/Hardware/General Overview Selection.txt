@@ -79,3 +79,36 @@ Now, because I have 2 switches there has to be a router. For me it was important
 Luckily I have found a used „MikroTik RouterBOARD hEX S RB760iGS“ for only 39€. Which was totaly worth it. The router even has a SFP-Port, so upgrading won't be a problem.
 
 Also, the order of 100m of Ethernet cable is made and will shortly arrive to connect everything together.
+
+18.10.2026
+As a Network technology - IT graduate I messed up. I was too keen on building this masterpiece, that I have forgot to look for the importantn aspects of an cable.
+First of all, the ordered cable is not S/FTP (Shielded/Foiled Twisted Pair), but U/UTP (Unschielded Twisted Pair).
+Next, the cable is CCA (Copper-Clad Aluminum) and not Copper pure for PoE. Some beginner's mistakes I have made right now.
+
+But I rectified the mistakes and orderded something else:
+
+Network installation cable:
+1. DIGITUS 50 m Cat 7 Network Cable - S-FTP (PiMF) Simplex - CPR Dca - LSZH Halogen-free - 1200 MHz Copper AWG 23/1 - PoE+ Compatible - LAN Installation Cable, Ethernet Cable - Orange
+Patch cables:
+2. deleyCON 2m CAT7 network cable RJ45 10 Gigabit, 10 pieces - Assorted colors (Black, White, Blue, Red, Green)
+3. FGB 10 Gbps Patch Cable 0.25m x10, RJ45 Network Cable CAT 7 - Black
+
+
+Where I will probably make thi call for the patch cables:
+
+Red = Internet & Firewall synchronization (Critical)
+    Cable 1: From the internet modem to the WAN port of the MikroTik hEX S router.
+    Cable 2: The direct heartbeat line (redundancy sync) between the two Fujitsu computers.
+Blue = The Dell PowerEdge servers
+    Cable 1: Dell R710 Server 1 to the HP 24-port switch.
+    Cable 2: Dell R710 Server 2 to the HP 24-port switch.
+Green = The Firewall-Uplinks
+    Cable 1: Fujitsu Firewall 1 to the main switch.
+    Cable 2: Fujitsu Firewall 2 to the main switch.
+White = Guest VLAN & Security
+    Cable 1: For the connection that carries the isolated guest VLAN from the MikroTik router to the HP switch.
+    Cable 2: From the HP switch to the Netgear PoE switch (for the port that passes the guest VLAN through to the access point in the kitchen).
+Black = Switch uplinks & infrastructure
+    Cable 1: The main network connection (trunk) between the HP 24-port switch and the Netgear PoE switch.
+    Cable 2: Spare.
+

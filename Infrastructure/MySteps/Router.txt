@@ -65,3 +65,7 @@ Flags: X - disabled, I - invalid, D - dynamic
     1 142.251.14.100                             56 114 20ms 
     2 142.251.14.100                             56 114 20ms 
     sent=3 received=3 packet-loss=0% min-rtt=20ms avg-rtt=20ms max-rtt=20ms 
+
+Restore point Checkpoint
+
+[admin@AT-LNZ-A1-RTR-01] > export file=backup-step-till-NAT

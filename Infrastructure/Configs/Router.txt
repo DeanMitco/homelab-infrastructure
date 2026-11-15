@@ -1,0 +1,13 @@
+Router identity: AT-LNZ-A1-RTR-01
+
+Bridges:
+LAN_bridge
+
+Ports:
+eth02 - LAN_bridge
+
+Addresses:
+192.168.88.1/24 - LAN_bridge
+
+DHCP:
+LAN_bridge

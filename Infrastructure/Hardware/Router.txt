@@ -1,0 +1,7 @@
+Mikrotik Hex S RB760iGS
+
+https://mikrotik.com/product/hex_s
+
+Manual:
+https://manual.mikrotik.com/hardware/hex-s/
+https://manual.mikrotik.com/docs/introduction

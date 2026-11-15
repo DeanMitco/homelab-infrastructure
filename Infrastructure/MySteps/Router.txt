@@ -1,0 +1,47 @@
+Because the switch was bought used, I had to hard reset it's configuration and password.
+I read the users manual "https://manual.mikrotik.com/hardware/hex-s/" where it states that upon 
+releasing the reset button after the solid green causes a clearance of configration and bridge all interfaces.
+
+Set identity
+
+Router identity Pattern: <Country>-<City/Site>-<Building/Floor>-<Role>-<Sequence/nn>
+
+I have chosen this naming pattern because it is scalable accross Countries, Cities, 
+Buildings and different hardware, but also clearly see redundant components.
+Resource: https://obelinf.com/reference/device-naming-conventions/
+
+Administrator password set (checked)
+Verify the firewall is enabled (checked) -> No Firewall rules
+
+Next Step:
+https://manual.mikrotik.com/docs/getting-started/manual-network-setup/
+
+With WinBox
+Added a Bridge: LAN_bridge
+Added a new Port: eth02 with LAN_bridge
+Added a new Address: 192.168.88.1/24 with LAN_bridge
+
+DHCP:
+With CLI:
+
+[admin@AT-LNZ-A1-RTR-01] > ip dhcp-server setup
+Select interface to run DHCP server on 
+
+dhcp server interface: LAN_bridge
+Select network for DHCP addresses 
+
+dhcp address space: 192.168.88.0/24
+Select gateway for given network 
+
+gateway for dhcp network: 192.168.88.1
+Select pool of ip addresses given out by DHCP server 
+
+addresses to give out: 192.168.88.2-192.168.88.254
+Select DNS servers 
+
+dns servers: 192.168.88.1
+Select lease time 
+
+lease time: 1d
+
+

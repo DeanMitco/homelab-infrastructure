@@ -44,4 +44,24 @@ Select lease time
 
 lease time: 1d
 
+Some more DHCP:
 
+[admin@AT-LNZ-A1-RTR-01] > /ip dhcp-client add disabled=no interface=ether1
+[admin@AT-LNZ-A1-RTR-01] > ip dhcp-client print
+Flags: X - disabled, I - invalid, D - dynamic 
+ #   INTERFACE                             USE-PEER-DNS ADD-DEFAULT-ROUTE STATUS        ADDRESS           
+ 0   ether1                                yes          yes               bound         10.0.0.241/24     
+[admin@AT-LNZ-A1-RTR-01] > ping 8.8.8.8
+  SEQ HOST                                     SIZE TTL TIME  STATUS                                      
+    0 8.8.8.8                                    56 118 20ms 
+    1 8.8.8.8                                    56 118 19ms 
+    2 8.8.8.8                                    56 118 19ms 
+    3 8.8.8.8                                    56 118 19ms 
+    sent=4 received=4 packet-loss=0% min-rtt=19ms avg-rtt=19ms max-rtt=20ms 
+
+[admin@AT-LNZ-A1-RTR-01] > /ping google.com
+  SEQ HOST                                     SIZE TTL TIME  STATUS                                      
+    0 142.251.14.100                             56 114 20ms 
+    1 142.251.14.100                             56 114 20ms 
+    2 142.251.14.100                             56 114 20ms 
+    sent=3 received=3 packet-loss=0% min-rtt=20ms avg-rtt=20ms max-rtt=20ms 

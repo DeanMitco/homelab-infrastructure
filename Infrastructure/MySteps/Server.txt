@@ -1,0 +1,21 @@
+Over on my Server there are some buttons and i pressed on View, to see the iDRAC-IP.
+
+Then after seeing the IP I connect to the web interface with Firefox, but I was getting blocked.
+
+The TLS version is very old, so I had to set the Firefox version like this to an older one
+
+type:
+about:config
+search:
+security.tls.version.min
+set to:
+1
+
+
+Now I wanted to see how I can open the console but there is only one file being donwloaded? I am confused.
+
+To connect to the Server using the file I just downloaded I installed (viewer.jnlp) - OpenWebStart
+Also little Tip, remove the extended files name after the .jnlp
+
+I tried, but it's very complicated, there is a security File which needs to be modified and so on. The next step is trying 
+it with Docker.

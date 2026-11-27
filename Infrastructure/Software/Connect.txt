@@ -1,0 +1,10 @@
+For the Router: Mikrotik Hex S RB760iGS
+https://mikrotik.com/download/winbox
+
+For the Server: Dell Poweredge r710
+https://openwebstart.com/download/
+
+For the Switch: HP JG927A 48G
+https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+with Console Cable
+

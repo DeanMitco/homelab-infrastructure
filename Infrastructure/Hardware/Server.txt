@@ -1,0 +1,8 @@
+Dell Poweredge r710
+
+de: https://www.dell.com/support/kbdoc/de-at/000133536/poweredge-idrac-standardleitfaden-f%C3%BCr-nutzernamen-und-kennwort
+en: https://www.dell.com/support/kbdoc/en-us/000133536/dell-poweredge-what-is-the-default-username-and-password-for-idrac
+
+Cool Infos
+
+https://docs.hetzner.com/de/robot/dedicated-server/dell-quickstart/dell-poweredge-quickstart-guide-14g/

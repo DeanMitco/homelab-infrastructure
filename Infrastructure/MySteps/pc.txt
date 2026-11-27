@@ -1,0 +1,12 @@
+Now for the PC I used these commands to get new IP Address
+
+ipconfig /release
+ipconfig /renew
+
+Now the PC got the IP 192.168.56.1
+
+ping 192.168.88.1 WORKS!
+ping 192.168.88.2 WORKS!
+
+ping 8.8.8.8 WORKS!
+--------------------

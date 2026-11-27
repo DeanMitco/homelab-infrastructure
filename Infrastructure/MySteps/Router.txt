@@ -69,3 +69,22 @@ Flags: X - disabled, I - invalid, D - dynamic
 Restore point Checkpoint
 
 [admin@AT-LNZ-A1-RTR-01] > export file=backup-step-till-NAT
+
+--------------------
+no internet yet why?
+
+Maybe NAT?
+
+by using the Nat Blog arcticle i have configured NAT on my Router
+
+First go to ip->Firewall->Nat
+add Out.Interface as ether1
+
+set the action to masquerade
+
+DHCP Client is already set to ether1
+
+for DNS I checked the "Allow Remote Requests"
+
+check pc.txt for next steps
+--------------------

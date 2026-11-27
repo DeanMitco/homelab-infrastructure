@@ -1,0 +1,59 @@
+1. Step Topology
+I connected the blue Console Cable to the Switch and with USB to my laptop.
+ether2 LAN over LAN_bridge from Router to my Netowrk 192.168.88.0/24 with patchcable to port 1
+of the HP 1920-48G (JG927A) connected
+
+HP-Switch 
+
+unlocked & configured the switch using PUTTY Software with specified settings:
+
+Connection Type:
+Serial
+Serial Line:
+COM3
+Speed:
+38400
+
+After connect Username was "admin" password "" was nothing.
+
+tried pinging think something was going to work, but noone responded 192.168.88.1 (Mikrotik), 192.168.88.2 (Switch)
+after connecting the pc to the Switch on port 11.
+
+Enabled full CLI by typing the command:
+_cmdline-mode on
+and then testing if one of the 2 usual passwords work
+
+"512900" did in fact not work
+"Jinhua1920unauthorized" worked
+
+The ports were indeed UP becase i have made these two commands in the full CLI
+
+display interface GigabitEthernet 1/0/1
+display interface GigabitEthernet 1/0/11
+
+PVID is for both 1
+
+Then I set the fix IP Address of the Switch to Management-IP 192.168.88.2 and set the gateway to 192.168.88.1
+
+system-view
+
+interface Vlan-interface 1
+    ip address 192.168.88.2 255.255.255.0
+    quit
+
+ip route-static 0.0.0.0 0.0.0.0 192.168.88.1
+
+save
+
+ping with PC to 192.168.88.2 works as well as 192.168.88.1
+
+no internet yet why?
+see next Router.txt
+--------------------
+Web User Login also works from PC and I can cofigure my Switch over the 192.168.88.2 ip
+
+
+
+
+
+

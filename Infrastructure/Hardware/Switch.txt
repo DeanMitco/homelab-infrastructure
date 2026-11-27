@@ -1,2 +1,7 @@
 HP 1920-48G (JG927A 48 Ports)
 
+https://support.hpe.com/hpesc/public/docDisplay?docId=a00023092en_us&docLocale=en_US
+
+https://gzhls.at/blob/ldb/8/4/a/a/32dbfae2cad94b13b2f3b32b73502090c12c.pdf
+
+https://openwrt.org/toh/hpe/1920-48g_jg927a

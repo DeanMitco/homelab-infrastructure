@@ -94,7 +94,7 @@ Patch cables:
 3. FGB 10 Gbps Patch Cable 0.25m x10, RJ45 Network Cable CAT 7 - Black
 
 
-Where I will probably make thi call for the patch cables:
+Where I will probably make this call for the patch cables:
 
 Red = Internet & Firewall synchronization (Critical)
     Cable 1: From the internet modem to the WAN port of the MikroTik hEX S router.
@@ -112,3 +112,18 @@ Black = Switch uplinks & infrastructure
     Cable 1: The main network connection (trunk) between the HP 24-port switch and the Netgear PoE switch.
     Cable 2: Spare.
 
+20.11.2026
+
+After configuring the Router, I now have come upon a new Problem. The used Switch has an old config and there is no reset button, like on the router.
+That's why i am ordering a DB9 to RJ45 Console Cable and a USB to RJ45 Console Cable.
+
+Before, I reconsidered the cables plugging and went with another variant.
+
+Also, some cat6a keystone rj45 patch panel is on the way.
+
+27.11.2026
+
+The Modular DIGITUS Patchpanel – 19 inch 1HE – 24 Ports, DB9 to RJ45, USB to RJ45 Console Cables and 
+Digitus Keystone Modules with deleyCON Cat6A RJ45 connectors from Keystone have arrived yesterday.
+
+I will be doing a little bit of cable management and seing if I can reset the Switchs configs.

@@ -1,0 +1,19 @@
+Proxmox1 / PC1
+
+User: root
+FQDN: pve1.local
+IPv4 CIDR: 192.168.88.10
+Gateway: 192.168.88.1
+DNS: 192.168.88.1
+
+Power Loss Automatic on
+------------------------
+Proxmox2 / PC2
+
+User: root
+FQDN: pve2.local
+IPv4 CIDR: 192.168.88.11
+Gateway: 192.168.88.1
+DNS: 192.168.88.1
+
+Power Loss Automatic on

@@ -1,0 +1,6 @@
+I have set up the two Fujtsu pcs with Proxmox VE.
+
+First I downloaded the ISO Proxmox VE and Rufus. Then you need a usb stick to flash it with the ISO. 
+Proxmox VE: https://www.proxmox.com/en/downloads/proxmox-virtual-environment/iso
+Rufus: https://rufus.ie/de/
+

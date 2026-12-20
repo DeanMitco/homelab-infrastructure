@@ -4,3 +4,22 @@ First I downloaded the ISO Proxmox VE and Rufus. Then you need a usb stick to fl
 Proxmox VE: https://www.proxmox.com/en/downloads/proxmox-virtual-environment/iso
 Rufus: https://rufus.ie/de/
 
+
+Realisation!
+I didn't need a 4 port card, it would have been enough with an intel 2 port network card.
+I guess learning by doing.
+
+I can connect to https://ip:port successfully over the web browser!
+After trying to get the right port, because I was unsure which port I selected in the installtion. It turns out it is the main one from the motherboard.
+I have come to a conclusion, that you need to think a lot before you buy all of the parts needed. You can truly save some money when planning right.
+
+I looked at all port with these commands in the proxmox shell:
+ip -br link
+ip -br addr
+bridge link
+
+then to see if the right WAN Cable was at nic1 I looked at the ports which one lights up with this command:
+ethtool -p nic1 15
+
+In between Step:
+Installed Ubuntu by using the command in powershell "wsl --install -d Ubuntu" for Ansible later.

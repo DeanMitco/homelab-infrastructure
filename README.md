@@ -17,7 +17,7 @@ A resilient, private, and secure on-premises infrastructure designed to eliminat
 
 ### Networking & Security
 * **Firewall (pfSense/OPNsense):** Custom policy enforcement to gain deep visibility into inbound and outbound WAN traffic.
-* **VPN (WireGuard/Tailscale):** Secure, encrypted remote access to home dashboards and internal resources from anywhere.
+* **Local management:** Only designated devices on the local admin network should reach the administration interfaces of Proxmox, the router and the switches.
 * **AdBlocker (Pi-hole / AdGuard Home):** Network-wide DNS sinkholing to block intrusive trackers and ads.
 
 ### Data & Infrastructure
@@ -45,8 +45,14 @@ To keep the system robust and reliable, the architecture adheres to these core p
 
 * **High Availability:** Implementing **VRRP** (Virtual Router Redundancy Protocol) for router/gateway resilience.
 * **Physical On-Premises Security:** Utilizing physical locks and strict local password management.
-* **Edge Security:** Hardened firewall rules with **zero open ports** directly exposed to the public internet (relying on VPN/reverse proxies).
+* **Edge security:** Block unsolicited inbound traffic on IPv4 and IPv6. Do not expose management services through port forwarding, VPN routes or reverse tunnels.
 * **Network Segmentation:** Strict VLAN isolation separating **Trusted Devices**, **Guest Networks**, and untrusted **IoT Components** (cameras, smart appliances).
 * **Data Protection:** Automated scheduled backups and system snapshot retention policies.
 
 ---
+
+## What I publish
+
+I document private IP addressing, hardware choices, experiments and failures so the network design is reproducible. Older notes describe what I tried at the time. A working connection alone does not demonstrate isolation.
+
+For each change I record the risk, the test I performed, the result and how to roll back. I keep credentials, raw configuration exports and packet captures outside Git. Before pushing I review the staged diff, including screenshots and command output.

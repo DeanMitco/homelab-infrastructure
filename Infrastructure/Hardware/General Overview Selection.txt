@@ -127,3 +127,9 @@ The Modular DIGITUS Patchpanel – 19 inch 1HE – 24 Ports, DB9 to RJ45, USB to
 Digitus Keystone Modules with deleyCON Cat6A RJ45 connectors from Keystone have arrived yesterday.
 
 I will be doing a little bit of cable management and seing if I can reset the Switchs configs.
+
+20.12.2026 - Revised plan for the four-port adapter
+
+The October port map is outdated. I have reserved physical port 2 for local Proxmox management.
+I plan to move the existing management bridge on the first host, verify access and only then repeat on the second.
+I will identify each socket on the hardware before assigning interfaces. Port 2 must stay separate from the WAN.

@@ -24,7 +24,7 @@ Added a new Address: 192.168.88.1/24 with LAN_bridge
 DHCP:
 With CLI:
 
-[admin@AT-LNZ-A1-RTR-01] > ip dhcp-server setup
+[AT-LNZ-A1-RTR-01] > ip dhcp-server setup
 Select interface to run DHCP server on 
 
 dhcp server interface: LAN_bridge
@@ -46,12 +46,12 @@ lease time: 1d
 
 Some more DHCP:
 
-[admin@AT-LNZ-A1-RTR-01] > /ip dhcp-client add disabled=no interface=ether1
-[admin@AT-LNZ-A1-RTR-01] > ip dhcp-client print
+[AT-LNZ-A1-RTR-01] > /ip dhcp-client add disabled=no interface=ether1
+[AT-LNZ-A1-RTR-01] > ip dhcp-client print
 Flags: X - disabled, I - invalid, D - dynamic 
  #   INTERFACE                             USE-PEER-DNS ADD-DEFAULT-ROUTE STATUS        ADDRESS           
  0   ether1                                yes          yes               bound         10.0.0.241/24     
-[admin@AT-LNZ-A1-RTR-01] > ping 8.8.8.8
+[AT-LNZ-A1-RTR-01] > ping 8.8.8.8
   SEQ HOST                                     SIZE TTL TIME  STATUS                                      
     0 8.8.8.8                                    56 118 20ms 
     1 8.8.8.8                                    56 118 19ms 
@@ -59,7 +59,7 @@ Flags: X - disabled, I - invalid, D - dynamic
     3 8.8.8.8                                    56 118 19ms 
     sent=4 received=4 packet-loss=0% min-rtt=19ms avg-rtt=19ms max-rtt=20ms 
 
-[admin@AT-LNZ-A1-RTR-01] > /ping google.com
+[AT-LNZ-A1-RTR-01] > /ping google.com
   SEQ HOST                                     SIZE TTL TIME  STATUS                                      
     0 142.251.14.100                             56 114 20ms 
     1 142.251.14.100                             56 114 20ms 
@@ -68,7 +68,7 @@ Flags: X - disabled, I - invalid, D - dynamic
 
 Restore point Checkpoint
 
-[admin@AT-LNZ-A1-RTR-01] > export file=backup-step-till-NAT
+[AT-LNZ-A1-RTR-01] > export file=backup-step-till-NAT
 
 --------------------
 no internet yet why?

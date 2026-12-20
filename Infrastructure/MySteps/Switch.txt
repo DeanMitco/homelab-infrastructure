@@ -14,17 +14,13 @@ COM3
 Speed:
 38400
 
-After connect Username was "admin" password "" was nothing.
+I connected through the local serial console. I keep login details out of the public log.
 
 tried pinging think something was going to work, but noone responded 192.168.88.1 (Mikrotik), 192.168.88.2 (Switch)
 after connecting the pc to the Switch on port 11.
 
-Enabled full CLI by typing the command:
-_cmdline-mode on
-and then testing if one of the 2 usual passwords work
-
-"512900" did in fact not work
-"Jinhua1920unauthorized" worked
+I used the CLI to check the switch ports and VLAN membership. I have omitted the access steps.
+I still need to verify that the switch requires a unique password and that only local admin devices can reach its management interface.
 
 The ports were indeed UP becase i have made these two commands in the full CLI
 

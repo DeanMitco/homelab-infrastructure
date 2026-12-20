@@ -56,3 +56,19 @@ thumbs.db
 *.tar
 *.gz
 *.zip
+
+# Local secrets, device exports and packet captures
+.env.*
+!.env.example
+.private/
+.secrets/
+*.agekey
+*.pfx
+id_rsa
+id_ed25519
+*.backup
+*.rsc
+config.xml
+config-*.xml
+*.pcap
+*.pcapng

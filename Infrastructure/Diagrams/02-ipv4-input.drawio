@@ -1,0 +1,475 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="IPv4 input chain" id="02-ipv4-input">
+    <mxGraphModel dx="1320" dy="1524" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1320" pageHeight="1524" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="33" width="1224" height="110"/>
+        </mxCell>
+        <mxCell id="accent" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=4;strokeColor=none;strokeWidth=1;fillColor=#007569;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="title">
+          <mxGeometry as="geometry" x="4" y="7" width="9" height="20"/>
+        </mxCell>
+        <mxCell id="section" value="HOME LAB    /    ROUTER SECURITY" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=17;fontColor=#007569;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="title">
+          <mxGeometry as="geometry" x="26" y="1" width="710" height="32"/>
+        </mxCell>
+        <mxCell id="heading" value="IPv4 input chain" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=46;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="title">
+          <mxGeometry as="geometry" x="2" y="40" width="750" height="60"/>
+        </mxCell>
+        <mxCell id="edition" value="NETWORK DOCUMENTATION     /     02  /  02" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=16;fontColor=#546B81;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="title">
+          <mxGeometry as="geometry" x="775" y="4" width="444" height="28"/>
+        </mxCell>
+        <mxCell id="device-info" value="MikroTik hEX S   /   RouterOS 6.49.24" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="title">
+          <mxGeometry as="geometry" x="775" y="56" width="444" height="38"/>
+        </mxCell>
+        <mxCell id="title-rule" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="151" width="1216" height="2"/>
+        </mxCell>
+        <mxCell id="match-key" value="RULE   /   MATCH CRITERIA" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=17;fontColor=#007569;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="177" width="428" height="30"/>
+        </mxCell>
+        <mxCell id="priority" value="Read from top to bottom." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="209" width="436" height="30"/>
+        </mxCell>
+        <mxCell id="action-key" value="ON MATCH" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=17;fontColor=#007569;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="967" y="177" width="299" height="30"/>
+        </mxCell>
+        <mxCell id="stop" value="The first match ends the check." style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="934" y="209" width="332" height="30"/>
+        </mxCell>
+        <mxCell id="start" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="499" y="176" width="402" height="64"/>
+        </mxCell>
+        <mxCell id="packet" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=64;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="start">
+          <mxGeometry as="geometry" x="0" y="0" width="402" height="64"/>
+        </mxCell>
+        <mxCell id="packet-label" value="IPv4 packet for the router" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=23;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="start">
+          <mxGeometry as="geometry" x="2" y="8" width="398" height="48"/>
+        </mxCell>
+        <mxCell id="rule-0-match" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="274" width="430" height="100"/>
+        </mxCell>
+        <mxCell id="rule-0-plate" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=none;strokeWidth=1;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-0-match">
+          <mxGeometry as="geometry" x="2" y="26" width="48" height="48"/>
+        </mxCell>
+        <mxCell id="rule-0-number" value="0" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-0-match">
+          <mxGeometry as="geometry" x="4" y="29" width="44" height="42"/>
+        </mxCell>
+        <mxCell id="rule-0-title" value="Connection state" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-0-match">
+          <mxGeometry as="geometry" x="70" y="13" width="359" height="36"/>
+        </mxCell>
+        <mxCell id="rule-0-criteria" value="Invalid" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="rule-0-match">
+          <mxGeometry as="geometry" x="70" y="52" width="358" height="34"/>
+        </mxCell>
+        <mxCell id="rule-0-separator" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="389" width="405" height="1"/>
+        </mxCell>
+        <mxCell id="rule-0-decision" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="499" y="277" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-0-check" value="" style="shape=rhombus;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#6085B2;strokeWidth=2;fillColor=#EEF5FF;html=0;shadow=0;gradientColor=none;glass=0;perimeter=rhombusPerimeter;" vertex="1" parent="rule-0-decision">
+          <mxGeometry as="geometry" x="0" y="0" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-0-question" value="Invalid?" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-0-decision">
+          <mxGeometry as="geometry" x="58" y="19" width="286" height="56"/>
+        </mxCell>
+        <mxCell id="rule-0-outcome" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="294" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-0-action" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=60;strokeColor=none;strokeWidth=1;fillColor=#B4303D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-0-outcome">
+          <mxGeometry as="geometry" x="0" y="0" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-0-label" value="DROP" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-0-outcome">
+          <mxGeometry as="geometry" x="2" y="8" width="216" height="44"/>
+        </mxCell>
+        <mxCell id="rule-0-yes" value="Yes" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#B4303D;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="921" y="289" width="100" height="29"/>
+        </mxCell>
+        <mxCell id="rule-1-match" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="406" width="430" height="100"/>
+        </mxCell>
+        <mxCell id="rule-1-plate" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=none;strokeWidth=1;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-1-match">
+          <mxGeometry as="geometry" x="2" y="26" width="48" height="48"/>
+        </mxCell>
+        <mxCell id="rule-1-number" value="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-1-match">
+          <mxGeometry as="geometry" x="4" y="29" width="44" height="42"/>
+        </mxCell>
+        <mxCell id="rule-1-title" value="Connection state" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-1-match">
+          <mxGeometry as="geometry" x="70" y="13" width="359" height="36"/>
+        </mxCell>
+        <mxCell id="rule-1-criteria" value="Established or related" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="rule-1-match">
+          <mxGeometry as="geometry" x="70" y="52" width="358" height="34"/>
+        </mxCell>
+        <mxCell id="rule-1-separator" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="521" width="405" height="1"/>
+        </mxCell>
+        <mxCell id="rule-1-decision" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="499" y="409" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-1-check" value="" style="shape=rhombus;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#6085B2;strokeWidth=2;fillColor=#EEF5FF;html=0;shadow=0;gradientColor=none;glass=0;perimeter=rhombusPerimeter;" vertex="1" parent="rule-1-decision">
+          <mxGeometry as="geometry" x="0" y="0" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-1-question" value="Established&#10;or related?" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-1-decision">
+          <mxGeometry as="geometry" x="58" y="19" width="286" height="56"/>
+        </mxCell>
+        <mxCell id="rule-1-no" value="No" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#476079;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="715" y="374" width="72" height="30"/>
+        </mxCell>
+        <mxCell id="rule-1-outcome" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="426" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-1-action" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=60;strokeColor=none;strokeWidth=1;fillColor=#087359;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-1-outcome">
+          <mxGeometry as="geometry" x="0" y="0" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-1-label" value="ACCEPT" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-1-outcome">
+          <mxGeometry as="geometry" x="2" y="8" width="216" height="44"/>
+        </mxCell>
+        <mxCell id="rule-1-yes" value="Yes" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#087359;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="921" y="421" width="100" height="29"/>
+        </mxCell>
+        <mxCell id="rule-2-match" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="538" width="430" height="100"/>
+        </mxCell>
+        <mxCell id="rule-2-plate" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=none;strokeWidth=1;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-2-match">
+          <mxGeometry as="geometry" x="2" y="26" width="48" height="48"/>
+        </mxCell>
+        <mxCell id="rule-2-number" value="2" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-2-match">
+          <mxGeometry as="geometry" x="4" y="29" width="44" height="42"/>
+        </mxCell>
+        <mxCell id="rule-2-title" value="LAN  /  Source 192.168.88.0/24" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-2-match">
+          <mxGeometry as="geometry" x="70" y="13" width="359" height="36"/>
+        </mxCell>
+        <mxCell id="rule-2-criteria" value="TCP destination port 8291" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="rule-2-match">
+          <mxGeometry as="geometry" x="70" y="52" width="358" height="34"/>
+        </mxCell>
+        <mxCell id="rule-2-separator" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="653" width="405" height="1"/>
+        </mxCell>
+        <mxCell id="rule-2-decision" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="499" y="541" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-2-check" value="" style="shape=rhombus;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#6085B2;strokeWidth=2;fillColor=#EEF5FF;html=0;shadow=0;gradientColor=none;glass=0;perimeter=rhombusPerimeter;" vertex="1" parent="rule-2-decision">
+          <mxGeometry as="geometry" x="0" y="0" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-2-question" value="WinBox from LAN?" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-2-decision">
+          <mxGeometry as="geometry" x="58" y="19" width="286" height="56"/>
+        </mxCell>
+        <mxCell id="rule-2-no" value="No" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#476079;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="715" y="506" width="72" height="30"/>
+        </mxCell>
+        <mxCell id="rule-2-outcome" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="558" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-2-action" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=60;strokeColor=none;strokeWidth=1;fillColor=#087359;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-2-outcome">
+          <mxGeometry as="geometry" x="0" y="0" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-2-label" value="ACCEPT" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-2-outcome">
+          <mxGeometry as="geometry" x="2" y="8" width="216" height="44"/>
+        </mxCell>
+        <mxCell id="rule-2-yes" value="Yes" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#087359;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="921" y="553" width="100" height="29"/>
+        </mxCell>
+        <mxCell id="rule-3-match" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="670" width="430" height="100"/>
+        </mxCell>
+        <mxCell id="rule-3-plate" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=none;strokeWidth=1;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-3-match">
+          <mxGeometry as="geometry" x="2" y="26" width="48" height="48"/>
+        </mxCell>
+        <mxCell id="rule-3-number" value="3" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-3-match">
+          <mxGeometry as="geometry" x="4" y="29" width="44" height="42"/>
+        </mxCell>
+        <mxCell id="rule-3-title" value="WAN  /  DHCP reply" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-3-match">
+          <mxGeometry as="geometry" x="70" y="13" width="359" height="36"/>
+        </mxCell>
+        <mxCell id="rule-3-criteria" value="UDP source 67, destination 68" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="rule-3-match">
+          <mxGeometry as="geometry" x="70" y="52" width="358" height="34"/>
+        </mxCell>
+        <mxCell id="rule-3-separator" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="785" width="405" height="1"/>
+        </mxCell>
+        <mxCell id="rule-3-decision" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="499" y="673" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-3-check" value="" style="shape=rhombus;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#6085B2;strokeWidth=2;fillColor=#EEF5FF;html=0;shadow=0;gradientColor=none;glass=0;perimeter=rhombusPerimeter;" vertex="1" parent="rule-3-decision">
+          <mxGeometry as="geometry" x="0" y="0" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-3-question" value="WAN DHCP reply?" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-3-decision">
+          <mxGeometry as="geometry" x="58" y="19" width="286" height="56"/>
+        </mxCell>
+        <mxCell id="rule-3-no" value="No" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#476079;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="715" y="638" width="72" height="30"/>
+        </mxCell>
+        <mxCell id="rule-3-outcome" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="690" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-3-action" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=60;strokeColor=none;strokeWidth=1;fillColor=#087359;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-3-outcome">
+          <mxGeometry as="geometry" x="0" y="0" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-3-label" value="ACCEPT" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-3-outcome">
+          <mxGeometry as="geometry" x="2" y="8" width="216" height="44"/>
+        </mxCell>
+        <mxCell id="rule-3-yes" value="Yes" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#087359;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="921" y="685" width="100" height="29"/>
+        </mxCell>
+        <mxCell id="rule-4-match" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="802" width="430" height="100"/>
+        </mxCell>
+        <mxCell id="rule-4-plate" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=none;strokeWidth=1;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-4-match">
+          <mxGeometry as="geometry" x="2" y="26" width="48" height="48"/>
+        </mxCell>
+        <mxCell id="rule-4-number" value="4" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-4-match">
+          <mxGeometry as="geometry" x="4" y="29" width="44" height="42"/>
+        </mxCell>
+        <mxCell id="rule-4-title" value="LAN  /  DHCP request" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-4-match">
+          <mxGeometry as="geometry" x="70" y="13" width="359" height="36"/>
+        </mxCell>
+        <mxCell id="rule-4-criteria" value="UDP source 68, destination 67" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="rule-4-match">
+          <mxGeometry as="geometry" x="70" y="52" width="358" height="34"/>
+        </mxCell>
+        <mxCell id="rule-4-separator" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="917" width="405" height="1"/>
+        </mxCell>
+        <mxCell id="rule-4-decision" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="499" y="805" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-4-check" value="" style="shape=rhombus;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#6085B2;strokeWidth=2;fillColor=#EEF5FF;html=0;shadow=0;gradientColor=none;glass=0;perimeter=rhombusPerimeter;" vertex="1" parent="rule-4-decision">
+          <mxGeometry as="geometry" x="0" y="0" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-4-question" value="LAN DHCP request?" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-4-decision">
+          <mxGeometry as="geometry" x="58" y="19" width="286" height="56"/>
+        </mxCell>
+        <mxCell id="rule-4-no" value="No" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#476079;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="715" y="770" width="72" height="30"/>
+        </mxCell>
+        <mxCell id="rule-4-outcome" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="822" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-4-action" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=60;strokeColor=none;strokeWidth=1;fillColor=#087359;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-4-outcome">
+          <mxGeometry as="geometry" x="0" y="0" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-4-label" value="ACCEPT" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-4-outcome">
+          <mxGeometry as="geometry" x="2" y="8" width="216" height="44"/>
+        </mxCell>
+        <mxCell id="rule-4-yes" value="Yes" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#087359;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="921" y="817" width="100" height="29"/>
+        </mxCell>
+        <mxCell id="rule-5-match" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="934" width="430" height="100"/>
+        </mxCell>
+        <mxCell id="rule-5-plate" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=none;strokeWidth=1;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-5-match">
+          <mxGeometry as="geometry" x="2" y="26" width="48" height="48"/>
+        </mxCell>
+        <mxCell id="rule-5-number" value="5" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-5-match">
+          <mxGeometry as="geometry" x="4" y="29" width="44" height="42"/>
+        </mxCell>
+        <mxCell id="rule-5-title" value="LAN  /  DNS" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-5-match">
+          <mxGeometry as="geometry" x="70" y="13" width="359" height="36"/>
+        </mxCell>
+        <mxCell id="rule-5-criteria" value="UDP destination port 53" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="rule-5-match">
+          <mxGeometry as="geometry" x="70" y="52" width="358" height="34"/>
+        </mxCell>
+        <mxCell id="rule-5-separator" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="1049" width="405" height="1"/>
+        </mxCell>
+        <mxCell id="rule-5-decision" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="499" y="937" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-5-check" value="" style="shape=rhombus;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#6085B2;strokeWidth=2;fillColor=#EEF5FF;html=0;shadow=0;gradientColor=none;glass=0;perimeter=rhombusPerimeter;" vertex="1" parent="rule-5-decision">
+          <mxGeometry as="geometry" x="0" y="0" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-5-question" value="LAN DNS over UDP?" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-5-decision">
+          <mxGeometry as="geometry" x="58" y="19" width="286" height="56"/>
+        </mxCell>
+        <mxCell id="rule-5-no" value="No" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#476079;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="715" y="902" width="72" height="30"/>
+        </mxCell>
+        <mxCell id="rule-5-outcome" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="954" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-5-action" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=60;strokeColor=none;strokeWidth=1;fillColor=#087359;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-5-outcome">
+          <mxGeometry as="geometry" x="0" y="0" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-5-label" value="ACCEPT" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-5-outcome">
+          <mxGeometry as="geometry" x="2" y="8" width="216" height="44"/>
+        </mxCell>
+        <mxCell id="rule-5-yes" value="Yes" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#087359;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="921" y="949" width="100" height="29"/>
+        </mxCell>
+        <mxCell id="rule-6-match" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="1066" width="430" height="100"/>
+        </mxCell>
+        <mxCell id="rule-6-plate" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=none;strokeWidth=1;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-6-match">
+          <mxGeometry as="geometry" x="2" y="26" width="48" height="48"/>
+        </mxCell>
+        <mxCell id="rule-6-number" value="6" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-6-match">
+          <mxGeometry as="geometry" x="4" y="29" width="44" height="42"/>
+        </mxCell>
+        <mxCell id="rule-6-title" value="LAN  /  DNS" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-6-match">
+          <mxGeometry as="geometry" x="70" y="13" width="359" height="36"/>
+        </mxCell>
+        <mxCell id="rule-6-criteria" value="TCP destination port 53" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="rule-6-match">
+          <mxGeometry as="geometry" x="70" y="52" width="358" height="34"/>
+        </mxCell>
+        <mxCell id="rule-6-separator" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="1181" width="405" height="1"/>
+        </mxCell>
+        <mxCell id="rule-6-decision" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="499" y="1069" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-6-check" value="" style="shape=rhombus;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#6085B2;strokeWidth=2;fillColor=#EEF5FF;html=0;shadow=0;gradientColor=none;glass=0;perimeter=rhombusPerimeter;" vertex="1" parent="rule-6-decision">
+          <mxGeometry as="geometry" x="0" y="0" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-6-question" value="LAN DNS over TCP?" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-6-decision">
+          <mxGeometry as="geometry" x="58" y="19" width="286" height="56"/>
+        </mxCell>
+        <mxCell id="rule-6-no" value="No" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#476079;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="715" y="1034" width="72" height="30"/>
+        </mxCell>
+        <mxCell id="rule-6-outcome" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="1086" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-6-action" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=60;strokeColor=none;strokeWidth=1;fillColor=#087359;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-6-outcome">
+          <mxGeometry as="geometry" x="0" y="0" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-6-label" value="ACCEPT" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-6-outcome">
+          <mxGeometry as="geometry" x="2" y="8" width="216" height="44"/>
+        </mxCell>
+        <mxCell id="rule-6-yes" value="Yes" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#087359;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="921" y="1081" width="100" height="29"/>
+        </mxCell>
+        <mxCell id="rule-7-match" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="1198" width="430" height="100"/>
+        </mxCell>
+        <mxCell id="rule-7-plate" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=none;strokeWidth=1;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-7-match">
+          <mxGeometry as="geometry" x="2" y="26" width="48" height="48"/>
+        </mxCell>
+        <mxCell id="rule-7-number" value="7" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-7-match">
+          <mxGeometry as="geometry" x="4" y="29" width="44" height="42"/>
+        </mxCell>
+        <mxCell id="rule-7-title" value="LAN  /  ICMP" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-7-match">
+          <mxGeometry as="geometry" x="70" y="13" width="359" height="36"/>
+        </mxCell>
+        <mxCell id="rule-7-criteria" value="All ICMP types" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="rule-7-match">
+          <mxGeometry as="geometry" x="70" y="52" width="358" height="34"/>
+        </mxCell>
+        <mxCell id="rule-7-separator" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="1313" width="405" height="1"/>
+        </mxCell>
+        <mxCell id="rule-7-decision" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="499" y="1201" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-7-check" value="" style="shape=rhombus;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#6085B2;strokeWidth=2;fillColor=#EEF5FF;html=0;shadow=0;gradientColor=none;glass=0;perimeter=rhombusPerimeter;" vertex="1" parent="rule-7-decision">
+          <mxGeometry as="geometry" x="0" y="0" width="402" height="94"/>
+        </mxCell>
+        <mxCell id="rule-7-question" value="ICMP from LAN?" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-7-decision">
+          <mxGeometry as="geometry" x="58" y="19" width="286" height="56"/>
+        </mxCell>
+        <mxCell id="rule-7-no" value="No" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#476079;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="715" y="1166" width="72" height="30"/>
+        </mxCell>
+        <mxCell id="rule-7-outcome" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1046" y="1218" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-7-action" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=60;strokeColor=none;strokeWidth=1;fillColor=#087359;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-7-outcome">
+          <mxGeometry as="geometry" x="0" y="0" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-7-label" value="ACCEPT" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-7-outcome">
+          <mxGeometry as="geometry" x="2" y="8" width="216" height="44"/>
+        </mxCell>
+        <mxCell id="rule-7-yes" value="Yes" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#087359;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="921" y="1213" width="100" height="29"/>
+        </mxCell>
+        <mxCell id="rule-8-match" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="1321" width="430" height="100"/>
+        </mxCell>
+        <mxCell id="rule-8-plate" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=none;strokeWidth=1;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-8-match">
+          <mxGeometry as="geometry" x="2" y="26" width="48" height="48"/>
+        </mxCell>
+        <mxCell id="rule-8-number" value="8" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-8-match">
+          <mxGeometry as="geometry" x="4" y="29" width="44" height="42"/>
+        </mxCell>
+        <mxCell id="rule-8-title" value="All remaining input" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-8-match">
+          <mxGeometry as="geometry" x="70" y="13" width="359" height="36"/>
+        </mxCell>
+        <mxCell id="rule-8-criteria" value="No previous rule matched" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="rule-8-match">
+          <mxGeometry as="geometry" x="70" y="52" width="358" height="34"/>
+        </mxCell>
+        <mxCell id="rule-8-outcome" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="590" y="1341" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-8-action" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=60;strokeColor=none;strokeWidth=1;fillColor=#B4303D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="rule-8-outcome">
+          <mxGeometry as="geometry" x="0" y="0" width="220" height="60"/>
+        </mxCell>
+        <mxCell id="rule-8-label" value="DROP" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=22;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="rule-8-outcome">
+          <mxGeometry as="geometry" x="2" y="8" width="216" height="44"/>
+        </mxCell>
+        <mxCell id="rule-8-no" value="No" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#476079;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="715" y="1292" width="72" height="30"/>
+        </mxCell>
+        <mxCell id="default" value="Default deny" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#B4303D;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="863" y="1353" width="400" height="36"/>
+        </mxCell>
+        <mxCell id="foot-rule" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="1439" width="1216" height="2"/>
+        </mxCell>
+        <mxCell id="foot-key" value="WAN = ether1      /      LAN = LAN_bridge" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#007569;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="1459" width="575" height="36"/>
+        </mxCell>
+        <mxCell id="foot-detail" value="Routed traffic through the router uses the forward chain." style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="1459" width="646" height="36"/>
+        </mxCell>
+        <mxCell id="rule-0-in" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="packet" target="rule-0-check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-0-hit" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#B4303D;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-0-check" target="rule-0-action">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-1-in" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-0-check" target="rule-1-check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-1-hit" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#087359;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-1-check" target="rule-1-action">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-2-in" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-1-check" target="rule-2-check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-2-hit" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#087359;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-2-check" target="rule-2-action">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-3-in" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-2-check" target="rule-3-check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-3-hit" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#087359;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-3-check" target="rule-3-action">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-4-in" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-3-check" target="rule-4-check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-4-hit" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#087359;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-4-check" target="rule-4-action">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-5-in" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-4-check" target="rule-5-check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-5-hit" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#087359;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-5-check" target="rule-5-action">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-6-in" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-5-check" target="rule-6-check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-6-hit" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#087359;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-6-check" target="rule-6-action">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-7-in" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-6-check" target="rule-7-check">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-7-hit" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#087359;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-7-check" target="rule-7-action">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule-8-in" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=3;startArrow=none;endArrow=block;endFill=1;endSize=9;" parent="1" source="rule-7-check" target="rule-8-action">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

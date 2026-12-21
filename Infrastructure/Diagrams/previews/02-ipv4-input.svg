@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1524" viewBox="0 0 1320 1524" role="img">
+<title>IPv4 input chain</title>
+<desc>RouterOS checks nine IPv4 input rules in order. It drops invalid traffic, accepts established and related packets, permits specific WinBox, DHCP, DNS and ICMP traffic and drops the remaining input. Each Yes arrow ends processing. A No arrow continues to the next rule.</desc>
+<rect width="1320" height="1524" fill="#FFFFFF"/>
+<rect x="52" y="40" width="9" height="20" rx="2" id="accent" fill="#007569" stroke="none" stroke-width="1"/>
+<text id="section" fill="#007569" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="74" y="55.95">HOME LAB    /    ROUTER SECURITY</tspan></text>
+<text id="heading" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="50" y="119.1">IPv4 input chain</tspan></text>
+<text id="edition" fill="#546B81" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="end" xml:space="preserve"><tspan x="1267" y="56.6">NETWORK DOCUMENTATION     /     02  /  02</tspan></text>
+<text id="device-info" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="end" xml:space="preserve"><tspan x="1267" y="115">MikroTik hEX S   /   RouterOS 6.49.24</tspan></text>
+<rect x="52" y="151" width="1216" height="2" rx="0" id="title-rule" fill="#D6E0E9" stroke="none" stroke-width="1"/>
+<text id="match-key" fill="#007569" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="54" y="197.95">RULE   /   MATCH CRITERIA</tspan></text>
+<text id="priority" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve"><tspan x="54" y="231">Read from top to bottom.</tspan></text>
+<text id="action-key" fill="#007569" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="end" xml:space="preserve"><tspan x="1266" y="197.95">ON MATCH</tspan></text>
+<text id="stop" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="end" xml:space="preserve"><tspan x="1266" y="231">The first match ends the check.</tspan></text>
+<rect x="499" y="176" width="402" height="64" rx="32" id="packet" fill="#142D44" stroke="none" stroke-width="1"/>
+<text id="packet-label" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="700" y="216.05">IPv4 packet for the router</tspan></text>
+<rect x="54" y="300" width="48" height="48" rx="10" id="rule-0-plate" fill="#F0F5F9" stroke="none" stroke-width="1"/>
+<text id="rule-0-number" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="78" y="332.4">0</tspan></text>
+<text id="rule-0-title" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="122" y="312.7">Connection state</tspan></text>
+<text id="rule-0-criteria" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve"><tspan x="122" y="350">Invalid</tspan></text>
+<rect x="54" y="389" width="405" height="1" rx="0" id="rule-0-separator" fill="#D6E0E9" stroke="none" stroke-width="1"/>
+<polygon points="499,324 700,277 901,324 700,371" id="rule-0-check" fill="#EEF5FF" stroke="#6085B2" stroke-width="2"/>
+<text id="rule-0-question" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="700" y="331.35">Invalid?</tspan></text>
+<rect x="1046" y="294" width="220" height="60" rx="30" id="rule-0-action" fill="#B4303D" stroke="none" stroke-width="1"/>
+<text id="rule-0-label" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="1156" y="331.7">DROP</tspan></text>
+<text id="rule-0-yes" fill="#B4303D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="971" y="309.8">Yes</tspan></text>
+<rect x="54" y="432" width="48" height="48" rx="10" id="rule-1-plate" fill="#F0F5F9" stroke="none" stroke-width="1"/>
+<text id="rule-1-number" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="78" y="464.4">1</tspan></text>
+<text id="rule-1-title" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="122" y="444.7">Connection state</tspan></text>
+<text id="rule-1-criteria" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve"><tspan x="122" y="482">Established or related</tspan></text>
+<rect x="54" y="521" width="405" height="1" rx="0" id="rule-1-separator" fill="#D6E0E9" stroke="none" stroke-width="1"/>
+<polygon points="499,456 700,409 901,456 700,503" id="rule-1-check" fill="#EEF5FF" stroke="#6085B2" stroke-width="2"/>
+<text id="rule-1-question" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="700" y="451.065">Established</tspan><tspan x="700" y="475.635">or related?</tspan></text>
+<text id="rule-1-no" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="715" y="395.3">No</tspan></text>
+<rect x="1046" y="426" width="220" height="60" rx="30" id="rule-1-action" fill="#087359" stroke="none" stroke-width="1"/>
+<text id="rule-1-label" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="1156" y="463.7">ACCEPT</tspan></text>
+<text id="rule-1-yes" fill="#087359" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="971" y="441.8">Yes</tspan></text>
+<rect x="54" y="564" width="48" height="48" rx="10" id="rule-2-plate" fill="#F0F5F9" stroke="none" stroke-width="1"/>
+<text id="rule-2-number" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="78" y="596.4">2</tspan></text>
+<text id="rule-2-title" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="122" y="576.7">LAN  /  Source 192.168.88.0/24</tspan></text>
+<text id="rule-2-criteria" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve"><tspan x="122" y="614">TCP destination port 8291</tspan></text>
+<rect x="54" y="653" width="405" height="1" rx="0" id="rule-2-separator" fill="#D6E0E9" stroke="none" stroke-width="1"/>
+<polygon points="499,588 700,541 901,588 700,635" id="rule-2-check" fill="#EEF5FF" stroke="#6085B2" stroke-width="2"/>
+<text id="rule-2-question" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="700" y="595.35">WinBox from LAN?</tspan></text>
+<text id="rule-2-no" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="715" y="527.3">No</tspan></text>
+<rect x="1046" y="558" width="220" height="60" rx="30" id="rule-2-action" fill="#087359" stroke="none" stroke-width="1"/>
+<text id="rule-2-label" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="1156" y="595.7">ACCEPT</tspan></text>
+<text id="rule-2-yes" fill="#087359" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="971" y="573.8">Yes</tspan></text>
+<rect x="54" y="696" width="48" height="48" rx="10" id="rule-3-plate" fill="#F0F5F9" stroke="none" stroke-width="1"/>
+<text id="rule-3-number" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="78" y="728.4">3</tspan></text>
+<text id="rule-3-title" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="122" y="708.7">WAN  /  DHCP reply</tspan></text>
+<text id="rule-3-criteria" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve"><tspan x="122" y="746">UDP source 67, destination 68</tspan></text>
+<rect x="54" y="785" width="405" height="1" rx="0" id="rule-3-separator" fill="#D6E0E9" stroke="none" stroke-width="1"/>
+<polygon points="499,720 700,673 901,720 700,767" id="rule-3-check" fill="#EEF5FF" stroke="#6085B2" stroke-width="2"/>
+<text id="rule-3-question" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="700" y="727.35">WAN DHCP reply?</tspan></text>
+<text id="rule-3-no" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="715" y="659.3">No</tspan></text>
+<rect x="1046" y="690" width="220" height="60" rx="30" id="rule-3-action" fill="#087359" stroke="none" stroke-width="1"/>
+<text id="rule-3-label" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="1156" y="727.7">ACCEPT</tspan></text>
+<text id="rule-3-yes" fill="#087359" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="971" y="705.8">Yes</tspan></text>
+<rect x="54" y="828" width="48" height="48" rx="10" id="rule-4-plate" fill="#F0F5F9" stroke="none" stroke-width="1"/>
+<text id="rule-4-number" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="78" y="860.4">4</tspan></text>
+<text id="rule-4-title" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="122" y="840.7">LAN  /  DHCP request</tspan></text>
+<text id="rule-4-criteria" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve"><tspan x="122" y="878">UDP source 68, destination 67</tspan></text>
+<rect x="54" y="917" width="405" height="1" rx="0" id="rule-4-separator" fill="#D6E0E9" stroke="none" stroke-width="1"/>
+<polygon points="499,852 700,805 901,852 700,899" id="rule-4-check" fill="#EEF5FF" stroke="#6085B2" stroke-width="2"/>
+<text id="rule-4-question" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="700" y="859.35">LAN DHCP request?</tspan></text>
+<text id="rule-4-no" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="715" y="791.3">No</tspan></text>
+<rect x="1046" y="822" width="220" height="60" rx="30" id="rule-4-action" fill="#087359" stroke="none" stroke-width="1"/>
+<text id="rule-4-label" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="1156" y="859.7">ACCEPT</tspan></text>
+<text id="rule-4-yes" fill="#087359" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="971" y="837.8">Yes</tspan></text>
+<rect x="54" y="960" width="48" height="48" rx="10" id="rule-5-plate" fill="#F0F5F9" stroke="none" stroke-width="1"/>
+<text id="rule-5-number" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="78" y="992.4">5</tspan></text>
+<text id="rule-5-title" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="122" y="972.7">LAN  /  DNS</tspan></text>
+<text id="rule-5-criteria" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve"><tspan x="122" y="1010">UDP destination port 53</tspan></text>
+<rect x="54" y="1049" width="405" height="1" rx="0" id="rule-5-separator" fill="#D6E0E9" stroke="none" stroke-width="1"/>
+<polygon points="499,984 700,937 901,984 700,1031" id="rule-5-check" fill="#EEF5FF" stroke="#6085B2" stroke-width="2"/>
+<text id="rule-5-question" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="700" y="991.35">LAN DNS over UDP?</tspan></text>
+<text id="rule-5-no" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="715" y="923.3">No</tspan></text>
+<rect x="1046" y="954" width="220" height="60" rx="30" id="rule-5-action" fill="#087359" stroke="none" stroke-width="1"/>
+<text id="rule-5-label" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="1156" y="991.7">ACCEPT</tspan></text>
+<text id="rule-5-yes" fill="#087359" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="971" y="969.8">Yes</tspan></text>
+<rect x="54" y="1092" width="48" height="48" rx="10" id="rule-6-plate" fill="#F0F5F9" stroke="none" stroke-width="1"/>
+<text id="rule-6-number" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="78" y="1124.4">6</tspan></text>
+<text id="rule-6-title" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="122" y="1104.7">LAN  /  DNS</tspan></text>
+<text id="rule-6-criteria" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve"><tspan x="122" y="1142">TCP destination port 53</tspan></text>
+<rect x="54" y="1181" width="405" height="1" rx="0" id="rule-6-separator" fill="#D6E0E9" stroke="none" stroke-width="1"/>
+<polygon points="499,1116 700,1069 901,1116 700,1163" id="rule-6-check" fill="#EEF5FF" stroke="#6085B2" stroke-width="2"/>
+<text id="rule-6-question" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="700" y="1123.35">LAN DNS over TCP?</tspan></text>
+<text id="rule-6-no" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="715" y="1055.3">No</tspan></text>
+<rect x="1046" y="1086" width="220" height="60" rx="30" id="rule-6-action" fill="#087359" stroke="none" stroke-width="1"/>
+<text id="rule-6-label" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="1156" y="1123.7">ACCEPT</tspan></text>
+<text id="rule-6-yes" fill="#087359" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="971" y="1101.8">Yes</tspan></text>
+<rect x="54" y="1224" width="48" height="48" rx="10" id="rule-7-plate" fill="#F0F5F9" stroke="none" stroke-width="1"/>
+<text id="rule-7-number" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="78" y="1256.4">7</tspan></text>
+<text id="rule-7-title" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="122" y="1236.7">LAN  /  ICMP</tspan></text>
+<text id="rule-7-criteria" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve"><tspan x="122" y="1274">All ICMP types</tspan></text>
+<rect x="54" y="1313" width="405" height="1" rx="0" id="rule-7-separator" fill="#D6E0E9" stroke="none" stroke-width="1"/>
+<polygon points="499,1248 700,1201 901,1248 700,1295" id="rule-7-check" fill="#EEF5FF" stroke="#6085B2" stroke-width="2"/>
+<text id="rule-7-question" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="700" y="1255.35">ICMP from LAN?</tspan></text>
+<text id="rule-7-no" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="715" y="1187.3">No</tspan></text>
+<rect x="1046" y="1218" width="220" height="60" rx="30" id="rule-7-action" fill="#087359" stroke="none" stroke-width="1"/>
+<text id="rule-7-label" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="1156" y="1255.7">ACCEPT</tspan></text>
+<text id="rule-7-yes" fill="#087359" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="971" y="1233.8">Yes</tspan></text>
+<rect x="54" y="1347" width="48" height="48" rx="10" id="rule-8-plate" fill="#F0F5F9" stroke="none" stroke-width="1"/>
+<text id="rule-8-number" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="78" y="1379.4">8</tspan></text>
+<text id="rule-8-title" fill="#142D44" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="122" y="1359.7">All remaining input</tspan></text>
+<text id="rule-8-criteria" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve"><tspan x="122" y="1397">No previous rule matched</tspan></text>
+<rect x="590" y="1341" width="220" height="60" rx="30" id="rule-8-action" fill="#B4303D" stroke="none" stroke-width="1"/>
+<text id="rule-8-label" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve"><tspan x="700" y="1378.7">DROP</tspan></text>
+<text id="rule-8-no" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="715" y="1313.3">No</tspan></text>
+<text id="default" fill="#B4303D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" text-anchor="end" xml:space="preserve"><tspan x="1263" y="1378.35">Default deny</tspan></text>
+<rect x="52" y="1439" width="1216" height="2" rx="0" id="foot-rule" fill="#D6E0E9" stroke="none" stroke-width="1"/>
+<text id="foot-key" fill="#007569" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="start" xml:space="preserve"><tspan x="54" y="1484">WAN = ether1      /      LAN = LAN_bridge</tspan></text>
+<text id="foot-detail" fill="#476079" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="end" xml:space="preserve"><tspan x="1266" y="1484">Routed traffic through the router uses the forward chain.</tspan></text>
+<polygon points="700,277 694,264 706,264" fill="#476079"/>
+<polyline id="rule-0-in" points="700,240 700,266" stroke="#476079" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="1046,324 1033,330 1033,318" fill="#B4303D"/>
+<polyline id="rule-0-hit" points="901,324 1035,324" stroke="#B4303D" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="700,409 694,396 706,396" fill="#476079"/>
+<polyline id="rule-1-in" points="700,371 700,398" stroke="#476079" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="1046,456 1033,462 1033,450" fill="#087359"/>
+<polyline id="rule-1-hit" points="901,456 1035,456" stroke="#087359" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="700,541 694,528 706,528" fill="#476079"/>
+<polyline id="rule-2-in" points="700,503 700,530" stroke="#476079" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="1046,588 1033,594 1033,582" fill="#087359"/>
+<polyline id="rule-2-hit" points="901,588 1035,588" stroke="#087359" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="700,673 694,660 706,660" fill="#476079"/>
+<polyline id="rule-3-in" points="700,635 700,662" stroke="#476079" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="1046,720 1033,726 1033,714" fill="#087359"/>
+<polyline id="rule-3-hit" points="901,720 1035,720" stroke="#087359" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="700,805 694,792 706,792" fill="#476079"/>
+<polyline id="rule-4-in" points="700,767 700,794" stroke="#476079" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="1046,852 1033,858 1033,846" fill="#087359"/>
+<polyline id="rule-4-hit" points="901,852 1035,852" stroke="#087359" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="700,937 694,924 706,924" fill="#476079"/>
+<polyline id="rule-5-in" points="700,899 700,926" stroke="#476079" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="1046,984 1033,990 1033,978" fill="#087359"/>
+<polyline id="rule-5-hit" points="901,984 1035,984" stroke="#087359" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="700,1069 694,1056 706,1056" fill="#476079"/>
+<polyline id="rule-6-in" points="700,1031 700,1058" stroke="#476079" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="1046,1116 1033,1122 1033,1110" fill="#087359"/>
+<polyline id="rule-6-hit" points="901,1116 1035,1116" stroke="#087359" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="700,1201 694,1188 706,1188" fill="#476079"/>
+<polyline id="rule-7-in" points="700,1163 700,1190" stroke="#476079" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="1046,1248 1033,1254 1033,1242" fill="#087359"/>
+<polyline id="rule-7-hit" points="901,1248 1035,1248" stroke="#087359" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polygon points="700,1341 694,1328 706,1328" fill="#476079"/>
+<polyline id="rule-8-in" points="700,1295 700,1330" stroke="#476079" stroke-width="3" stroke-linejoin="round" fill="none"/>
+</svg>

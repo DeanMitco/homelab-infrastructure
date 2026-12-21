@@ -88,3 +88,27 @@ for DNS I checked the "Allow Remote Requests"
 
 check pc.txt for next steps
 --------------------
+RTR update
+
+1. Check for updates for RouterOS version over CLI in WinBox
+/system resource print
+
+and look for - version: 6.49 (stable)
+
+I then check for updates
+/system/package/update/check-for-updates
+
+            channel: stable
+  installed-version: 6.49.04
+     latest-version: 6.49.04
+             status: New update available
+
+Be ware when updating, the connection is lost from your switch to the router, because the Router boots up again.
+/system/package/update/install
+
+After install I now have a better version
+
+            channel: stable
+  installed-version: 6.49.24
+     latest-version: 6.49.24
+             status: System is already up to date

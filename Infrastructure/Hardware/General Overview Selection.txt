@@ -133,3 +133,87 @@ I will be doing a little bit of cable management and seing if I can reset the Sw
 The October port map is outdated. I have reserved physical port 2 for local Proxmox management.
 I plan to move the existing management bridge on the first host, verify access and only then repeat on the second.
 I will identify each socket on the hardware before assigning interfaces. Port 2 must stay separate from the WAN.
+
+21.12.2026
+
+Objective
+
+The objective of this implementation was to reduce the attack surface
+of my MikroTik hEX S router while maintaining internet connectivity
+and local administrative access.
+
+Initial Situation
+
+During my initial security assessment, I discovered that the router
+had no configured IPv4 firewall filter rules.
+
+Although NAT masquerading was already configured and internet
+connectivity was working, the router lacked explicit input filtering.
+
+Several management services were enabled, increasing the potential
+attack surface.
+
+Risk Assessment
+
+The identified risks included:
+
+- Unauthorized access to router management services
+- Potential misuse of the DNS resolver
+- Unrestricted incoming IPv4 traffic to the router
+- Accidental administrative lockout during configuration changes
+
+Implementation
+
+see Firewall.txt in MySteps
+
+Short Overview:
+Backup before modifying firewall config. Enable Safe Mode.
+2 interface lists created
+- WAN = ether1
+- LAN = LAN_bridge
+
+implemented stateful IPv4 input firewall
+FW drops invalid packets, accepts established and related connections
+Additonal rules: allow local WinBox, DHCP communication, DNS resolution, ICMP traffic from LAN
+final rule drops all input traffic
+
+List of what has been done today:
+
+Before                  |                             After
+No IPv4 filter rules                     Nine IPv4 input rules
+No defined network groups                LAN and WAN interface lists
+No filtering of new mgnt. conn.          WinBox access via IPv4 restricted to the LAN
+DNS access without specific filtering    DNS requests via the input chain restricted to the LAN
+No final drop rule                       Default-deny principle
+Changes carry a risk of lockout          Controlled changes using "safe mode"
+
+Today has been a successfull day by learning some new Cybersecurity-concepts:
+- Firewall Hardening
+- Stateful Packet Inspection
+- Default deny
+- Access Control
+- Attack Surface Reduction
+- Change management
+- Rollback planning
+- Security validation
+
+
+Test Results
+
+| Test | Expected Result | Actual Result | Status |
+|---|---|---|---|
+| Router ICMP | Reachable | 2/2 replies | PASS |
+| Internet ICMP | Reachable | 3/3 replies | PASS |
+| DNS Resolution | Valid response | IPv4 and IPv6 records returned | PASS |
+| WinBox Reconnection | Successful login | Successful | PASS |
+| WAN Management Access | Blocked | Not tested | PENDING |
+| DHCP Lease Renewal | Successful | Not tested | PENDING |
+
+
+Ressource	Was du daraus lernst
+https://manual.mikrotik.com/docs/getting-started/securing-your-router/ – Router Hardening
+https://manual.mikrotik.com/docs/firewall-and-quality-of-service/firewall/filter/ – Firewall Filter	rules and Chains
+https://manual.mikrotik.com/docs/firewall-and-quality-of-service/connection-tracking/ – Connection Tracking	Stateful Firewall
+https://manual.mikrotik.com/docs/firewall-and-quality-of-service/packet-flow-in-routeros/ – Packet Flow
+https://manual.mikrotik.com/docs/getting-started/configuration-management/backup/ – Configuration Management Safe Mode and Rollback
+https://manual.mikrotik.com/docs/getting-started/configuration-management/backup/ – Backup

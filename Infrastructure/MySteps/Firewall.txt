@@ -23,3 +23,132 @@ ethtool -p nic1 15
 
 In between Step:
 Installed Ubuntu by using the command in powershell "wsl --install -d Ubuntu" for Ansible later.
+-------------------------
+Mikrotik (RTR) FW:
+https://manual.mikrotik.com/docs/getting-started/securing-your-router/
+
+Before changing Settings I backed up my configurations from the RTR.
+I then updated the RTR - see Router.txt
+
+I used RouterOS safe mode to minimze the risk of losing administrative access while modifying the firewall rules. This also provides a rollback mechanism if my management conn is unexpectedly interrupted. (Power outtage e.g.)
+https://manual.mikrotik.com/docs/getting-started/configuration-management/
+
+Strg + X  - to enter Safe mode
+
+https://manual.mikrotik.com/docs/firewall-and-quality-of-service/firewall/filter/
+
+See Packet Flow: https://manual.mikrotik.com/docs/firewall-and-quality-of-service/packet-flow-in-routeros/#chains
+
+I think 2 Groups are just right.
+
+WAN - Network direction to Internet
+LAN - Local Network
+
+<SAFE> /interface list add name=WAN
+<SAFE> /interface list add name=LAN
+
+<SAFE> /interface list member add list=WAN interface=ether1
+<SAFE> /interface list member add list=LAN interface=LAN_bridge
+
+I use the LAN_bridge because my ether2 is already part of LAN_bridge
+
+The objective is to restrict access to the router's management services and prevent unauthorized connectrions from the WAN interface.
+
+<SAFE> /ip firewall filter add chain=input action=drop connection-state=invalid comment="Drop invalid packets"
+<SAFE> /ip firewall filter add chain=input action=accept connection-state=established,related comment="Allow established and related connections"
+<SAFE> /ip firewall filter add chain=input action=accept in-interface-list=LAN src-address=192.168.88.0/24 protocol=tcp dst-port=8291 comment="Allow WinBox from LAN"
+<SAFE> /ip firewall filter add chain=input action=accept in-interface-list=WAN protocol=udp src-port=67 dst-port=68 comment="Allow WAN DHCP replies"
+<SAFE> /ip firewall filter add chain=input action=accept in-interface-list=LAN protocol=udp src-port=68 dst-port=67 comment="Allow LAN DHCP replies"
+<SAFE> /ip firewall filter add chain=input action=accept in-interface-list=LAN protocol=udp dst-port=53 comment="Allow LAN DNS UDP"
+<SAFE> /ip firewall filter add chain=input action=accept in-interface-list=LAN protocol=tcp dst-port=53 comment="Allow LAN DNS TCP"
+<SAFE> /ip firewall filter add chain=input action=accept in-interface-list=LAN protocol=icmp comment="Allow LAN ICMP"
+<SAFE> /ip firewall filter add chain=input action=drop comment="Drop all remaining input traffic"
+
+It is very important how you type the commands. Because the router procceses the sequence after your commands input.
+
+<SAFE> /ip firewall filter print
+Flags: X - disabled, I - invalid, D - dynamic 
+ 0    ;;; Drop invalid packets
+      chain=input action=drop connection-state=invalid 
+
+ 1    ;;; Allow established and related connections
+      chain=input action=accept connection-state=established,related 
+
+ 2    ;;; Allow WinBox from LAN
+      chain=input action=accept protocol=tcp src-address=192.168.88.0/24 in-interface-list=LAN dst-port=8291 
+
+ 3    ;;; Allow WAN DHCP replies
+      chain=input action=accept protocol=udp in-interface-list=WAN src-port=67 dst-port=68 
+
+ 4    ;;; Allow LAN DHCP replies
+      chain=input action=accept protocol=udp in-interface-list=LAN src-port=68 dst-port=67 
+
+ 5    ;;; Allow LAN DNS UDP
+      chain=input action=accept protocol=udp in-interface-list=LAN dst-port=53 
+
+ 6    ;;; Allow LAN DNS TCP
+      chain=input action=accept protocol=tcp in-interface-list=LAN dst-port=53 
+
+ 7    ;;; Allow LAN ICMP
+      chain=input action=accept protocol=icmp in-interface-list=LAN 
+
+ 8    ;;; Drop all remaining input traffic
+      chain=input action=drop 
+
+<SAFE> /ip firewall filter set 4 comment="Allow LAN DHCP requests"
+
+I changed the comment, because it was wrong.
+
+-------------------------
+Testing the Firewall with powershell
+
+PS > ping 192.168.88.1
+
+Ping wird ausgeführt für 192.168.88.1 mit 32 Bytes Daten:
+Antwort von 192.168.88.1: Bytes=32 Zeit<1ms TTL=64
+Antwort von 192.168.88.1: Bytes=32 Zeit<1ms TTL=64
+
+Ping-Statistik für 192.168.88.1:
+    Pakete: Gesendet = 2, Empfangen = 2, Verloren = 0
+    (0% Verlust),
+Ca. Zeitangaben in Millisek.:
+    Minimum = 0ms, Maximum = 0ms, Mittelwert = 0ms
+STRG-C
+PS > nslookup google.com 192.168.88.1
+Server:  UnKnown
+Address:  192.168.88.1
+
+Nicht autorisierende Antwort:
+Name:    google.com
+Addresses:  2a00:1450:4001:c17::64
+          2a00:1450:4001:c17::66
+          2a00:1450:4001:c17::65
+          2a00:1450:4001:c17::71
+          142.251.20.100
+          142.251.20.101
+          142.251.20.102
+          142.251.20.113
+          142.251.20.139
+          142.251.20.138
+
+PS > ping 8.8.8.8
+
+Ping wird ausgeführt für 8.8.8.8 mit 32 Bytes Daten:
+Antwort von 8.8.8.8: Bytes=32 Zeit=20ms TTL=117
+Antwort von 8.8.8.8: Bytes=32 Zeit=20ms TTL=117
+Antwort von 8.8.8.8: Bytes=32 Zeit=20ms TTL=117
+
+Ping-Statistik für 8.8.8.8:
+    Pakete: Gesendet = 3, Empfangen = 3, Verloren = 0
+    (0% Verlust),
+Ca. Zeitangaben in Millisek.:
+    Minimum = 20ms, Maximum = 20ms, Mittelwert = 20ms
+STRG-C
+
+Everything works!!
+
+Now test another WinBox connection, to not lock yourself out.
+after successfully connecting got to the old WinBox in SAFE mode.
+
+press again Strg + X
+[Safe Mode released]

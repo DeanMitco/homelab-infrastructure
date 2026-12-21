@@ -1,0 +1,507 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="Proxmox host cabling" id="01-cabling">
+    <mxGraphModel dx="1600" dy="1070" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1070" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="33" width="1504" height="110"/>
+        </mxCell>
+        <mxCell id="accent" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=4;strokeColor=none;strokeWidth=1;fillColor=#007569;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="title">
+          <mxGeometry as="geometry" x="4" y="7" width="9" height="20"/>
+        </mxCell>
+        <mxCell id="section" value="HOME LAB    /    PHYSICAL NETWORK" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=17;fontColor=#007569;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="title">
+          <mxGeometry as="geometry" x="26" y="1" width="710" height="32"/>
+        </mxCell>
+        <mxCell id="heading" value="Proxmox host cabling" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=46;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="title">
+          <mxGeometry as="geometry" x="2" y="40" width="1030" height="60"/>
+        </mxCell>
+        <mxCell id="edition" value="NETWORK DOCUMENTATION     /     01  /  02" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=16;fontColor=#546B81;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="title">
+          <mxGeometry as="geometry" x="1055" y="4" width="444" height="28"/>
+        </mxCell>
+        <mxCell id="device-info" value="Two Fujitsu Esprimo C720 hosts" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="title">
+          <mxGeometry as="geometry" x="1055" y="56" width="444" height="38"/>
+        </mxCell>
+        <mxCell id="title-rule" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="151" width="1496" height="2"/>
+        </mxCell>
+        <mxCell id="modem" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="44" y="173" width="274" height="110"/>
+        </mxCell>
+        <mxCell id="modem-outline" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=28;strokeColor=#F0F5F9;strokeWidth=2;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="modem">
+          <mxGeometry as="geometry" x="10" y="10" width="254" height="90"/>
+        </mxCell>
+        <mxCell id="modem-icon" value="" style="group;html=0;" vertex="1" parent="modem">
+          <mxGeometry as="geometry" x="28" y="27" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="modem-icon-tile" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=24;strokeColor=none;strokeWidth=1;fillColor=#476079;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="modem-icon">
+          <mxGeometry as="geometry" x="0" y="0" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="modem-icon-body0" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=6;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="modem-icon">
+          <mxGeometry as="geometry" x="9" y="19" width="38" height="19"/>
+        </mxCell>
+        <mxCell id="modem-icon-light00" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#476079;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="modem-icon">
+          <mxGeometry as="geometry" x="13" y="26.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="modem-icon-bar0" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#476079;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="modem-icon">
+          <mxGeometry as="geometry" x="36" y="27" width="7" height="3"/>
+        </mxCell>
+        <mxCell id="modem-title" value="ISP modem" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=23;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="modem">
+          <mxGeometry as="geometry" x="100" y="23" width="155" height="33"/>
+        </mxCell>
+        <mxCell id="modem-note" value="Internet uplink" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=17;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="modem">
+          <mxGeometry as="geometry" x="100" y="56" width="150" height="25"/>
+        </mxCell>
+        <mxCell id="modem-rj45" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#476079;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="modem">
+          <mxGeometry as="geometry" x="256" y="47" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="router" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="505" y="173" width="590" height="168"/>
+        </mxCell>
+        <mxCell id="router-outline" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=28;strokeColor=#A7BDD0;strokeWidth=2;fillColor=#F1F6FA;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="10" y="10" width="570" height="148"/>
+        </mxCell>
+        <mxCell id="router-icon" value="" style="group;html=0;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="37" y="31" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="router-icon-tile" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=24;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="router-icon">
+          <mxGeometry as="geometry" x="0" y="0" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="router-icon-body0" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=6;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="router-icon">
+          <mxGeometry as="geometry" x="9" y="19" width="38" height="19"/>
+        </mxCell>
+        <mxCell id="router-icon-light00" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="router-icon">
+          <mxGeometry as="geometry" x="13" y="26.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="router-icon-light01" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="router-icon">
+          <mxGeometry as="geometry" x="20" y="26.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="router-icon-light02" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="router-icon">
+          <mxGeometry as="geometry" x="27" y="26.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="router-icon-bar0" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="router-icon">
+          <mxGeometry as="geometry" x="36" y="27" width="7" height="3"/>
+        </mxCell>
+        <mxCell id="router-title" value="MikroTik hEX S" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=30;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="116" y="28" width="420" height="37"/>
+        </mxCell>
+        <mxCell id="router-ip" value="LAN gateway   192.168.88.1/24" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="117" y="66" width="425" height="26"/>
+        </mxCell>
+        <mxCell id="router-bridge-tag" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=12;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="205" y="107" width="180" height="34"/>
+        </mxCell>
+        <mxCell id="router-bridge-caption" value="LAN_bridge" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=17;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="207" y="109" width="176" height="30"/>
+        </mxCell>
+        <mxCell id="router-jack-a-label" value="to pve1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#B45812;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="33" y="106" width="152" height="30"/>
+        </mxCell>
+        <mxCell id="router-jack-b-label" value="to pve2" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#B45812;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="411" y="106" width="146" height="30"/>
+        </mxCell>
+        <mxCell id="router-ether1" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#476079;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="2" y="47" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="router-ether2" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="287" y="150" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="router-end-a" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#B45812;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="2" y="113" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="router-end-b" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#B45812;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="router">
+          <mxGeometry as="geometry" x="572" y="113" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="upstream-label" value="ether1 / WAN" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#476079;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="322" y="189" width="182" height="30"/>
+        </mxCell>
+        <mxCell id="status-key" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="190" width="420" height="85"/>
+        </mxCell>
+        <mxCell id="solid" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="status-key">
+          <mxGeometry as="geometry" x="12" y="22" width="56" height="4"/>
+        </mxCell>
+        <mxCell id="reported" value="Reported cable route" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=19;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="status-key">
+          <mxGeometry as="geometry" x="83" y="8" width="325" height="30"/>
+        </mxCell>
+        <mxCell id="broken0" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#B45812;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="status-key">
+          <mxGeometry as="geometry" x="12" y="61" width="15" height="4"/>
+        </mxCell>
+        <mxCell id="broken1" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#B45812;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="status-key">
+          <mxGeometry as="geometry" x="33" y="61" width="15" height="4"/>
+        </mxCell>
+        <mxCell id="broken2" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#B45812;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="status-key">
+          <mxGeometry as="geometry" x="54" y="61" width="15" height="4"/>
+        </mxCell>
+        <mxCell id="unverified" value="Router endpoint to verify" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=19;fontColor=#B45812;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="status-key">
+          <mxGeometry as="geometry" x="83" y="47" width="325" height="30"/>
+        </mxCell>
+        <mxCell id="uplink-src" value="ether2" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="817" y="338" width="285" height="30"/>
+        </mxCell>
+        <mxCell id="uplink-dst" value="port 1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="817" y="374" width="285" height="30"/>
+        </mxCell>
+        <mxCell id="hp-switch" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="268" y="400" width="1064" height="149"/>
+        </mxCell>
+        <mxCell id="hp-switch-outline" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=28;strokeColor=#142D44;strokeWidth=2;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="10" y="10" width="1044" height="129"/>
+        </mxCell>
+        <mxCell id="switch-icon" value="" style="group;html=0;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="68" y="30" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="switch-icon-tile" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=24;strokeColor=none;strokeWidth=1;fillColor=#31536D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="0" y="0" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="switch-icon-body0" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=6;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="9" y="11" width="38" height="15"/>
+        </mxCell>
+        <mxCell id="switch-icon-light00" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#31536D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="13" y="16.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="switch-icon-light01" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#31536D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="20" y="16.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="switch-icon-light02" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#31536D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="27" y="16.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="switch-icon-light03" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#31536D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="34" y="16.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="switch-icon-body1" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=6;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="9" y="30" width="38" height="15"/>
+        </mxCell>
+        <mxCell id="switch-icon-light10" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#31536D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="13" y="35.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="switch-icon-light11" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#31536D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="20" y="35.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="switch-icon-light12" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#31536D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="27" y="35.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="switch-icon-light13" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#31536D;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="switch-icon">
+          <mxGeometry as="geometry" x="34" y="35.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="switch-name" value="HP 1920-48G" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=31;fontColor=#FFFFFF;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="145" y="33" width="530" height="43"/>
+        </mxCell>
+        <mxCell id="switch-address" value="Switch management   192.168.88.2" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#E1ECF5;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="595" y="38" width="396" height="37"/>
+        </mxCell>
+        <mxCell id="switch-rule" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#47677F;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="38" y="94" width="988" height="1"/>
+        </mxCell>
+        <mxCell id="hp-port-1" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="524" y="2" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="hp-a-mgt" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#007569;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="87" y="131" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="hp-tag-a-mgt" value="pve1 MGMT" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=16;fontColor=#E2EDF5;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="36" y="98" width="118" height="29"/>
+        </mxCell>
+        <mxCell id="hp-a-lan" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#225CC5;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="281" y="131" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="hp-tag-a-lan" value="pve1 LAN" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=16;fontColor=#E2EDF5;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="230" y="98" width="118" height="29"/>
+        </mxCell>
+        <mxCell id="hp-admin" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#476079;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="524" y="131" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="hp-tag-admin" value="Port 11" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=16;fontColor=#E2EDF5;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="473" y="98" width="118" height="29"/>
+        </mxCell>
+        <mxCell id="hp-b-lan" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#225CC5;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="767" y="131" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="hp-tag-b-lan" value="pve2 LAN" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=16;fontColor=#E2EDF5;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="716" y="98" width="118" height="29"/>
+        </mxCell>
+        <mxCell id="hp-b-mgt" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#007569;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="961" y="131" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="hp-tag-b-mgt" value="pve2 MGMT" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=16;fontColor=#E2EDF5;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="hp-switch">
+          <mxGeometry as="geometry" x="910" y="98" width="118" height="29"/>
+        </mxCell>
+        <mxCell id="workstation" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="686" y="627" width="228" height="168"/>
+        </mxCell>
+        <mxCell id="workstation-outline" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=28;strokeColor=#F0F5F9;strokeWidth=2;fillColor=#F0F5F9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="workstation">
+          <mxGeometry as="geometry" x="10" y="10" width="208" height="148"/>
+        </mxCell>
+        <mxCell id="pc-icon" value="" style="group;html=0;" vertex="1" parent="workstation">
+          <mxGeometry as="geometry" x="86" y="28" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="pc-icon-tile" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=24;strokeColor=none;strokeWidth=1;fillColor=#476079;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pc-icon">
+          <mxGeometry as="geometry" x="0" y="0" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="pc-icon-display" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=6;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pc-icon">
+          <mxGeometry as="geometry" x="9" y="10" width="38" height="27"/>
+        </mxCell>
+        <mxCell id="pc-icon-glass" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#476079;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pc-icon">
+          <mxGeometry as="geometry" x="12" y="13" width="32" height="20"/>
+        </mxCell>
+        <mxCell id="pc-icon-stand" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pc-icon">
+          <mxGeometry as="geometry" x="26" y="36" width="4" height="8"/>
+        </mxCell>
+        <mxCell id="pc-icon-foot" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pc-icon">
+          <mxGeometry as="geometry" x="18" y="42" width="20" height="3"/>
+        </mxCell>
+        <mxCell id="pc-name" value="Admin PC" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="workstation">
+          <mxGeometry as="geometry" x="17" y="94" width="194" height="41"/>
+        </mxCell>
+        <mxCell id="admin-uplink" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#476079;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="workstation">
+          <mxGeometry as="geometry" x="106" y="2" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="pve1" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="44" y="633" width="620" height="306"/>
+        </mxCell>
+        <mxCell id="pve1-outline" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=28;strokeColor=#BDCDDB;strokeWidth=2;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="10" y="10" width="600" height="286"/>
+        </mxCell>
+        <mxCell id="a-wan-shade" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=18;strokeColor=none;strokeWidth=1;fillColor=#FEF1E2;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="34" y="28" width="170" height="75"/>
+        </mxCell>
+        <mxCell id="a-wan-nic" value="nic1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=23;fontColor=#B45812;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="36" y="34" width="166" height="30"/>
+        </mxCell>
+        <mxCell id="a-wan-role" value="OPNsense WAN" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#B45812;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="36" y="67" width="166" height="27"/>
+        </mxCell>
+        <mxCell id="a-wan" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#B45812;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="111" y="2" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="a-mgt-shade" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=18;strokeColor=none;strokeWidth=1;fillColor=#E6F5F1;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="234" y="28" width="170" height="75"/>
+        </mxCell>
+        <mxCell id="a-mgt-nic" value="nic0" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=23;fontColor=#007569;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="236" y="34" width="166" height="30"/>
+        </mxCell>
+        <mxCell id="a-mgt-role" value="Management" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#007569;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="236" y="67" width="166" height="27"/>
+        </mxCell>
+        <mxCell id="a-mgt" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#007569;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="311" y="2" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="a-lan-shade" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=18;strokeColor=none;strokeWidth=1;fillColor=#E8F0FE;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="428" y="28" width="170" height="75"/>
+        </mxCell>
+        <mxCell id="a-lan-nic" value="nic2" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=23;fontColor=#225CC5;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="430" y="34" width="166" height="30"/>
+        </mxCell>
+        <mxCell id="a-lan-role" value="OPNsense LAN" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#225CC5;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="430" y="67" width="166" height="27"/>
+        </mxCell>
+        <mxCell id="a-lan" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#225CC5;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="505" y="2" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="pve1-line1" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="30" y="122" width="560" height="1"/>
+        </mxCell>
+        <mxCell id="pve1-chassis" value="" style="group;html=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="38" y="143" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="pve1-chassis-tile" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=24;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1-chassis">
+          <mxGeometry as="geometry" x="0" y="0" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="pve1-chassis-body0" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=6;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1-chassis">
+          <mxGeometry as="geometry" x="9" y="11" width="38" height="15"/>
+        </mxCell>
+        <mxCell id="pve1-chassis-light00" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1-chassis">
+          <mxGeometry as="geometry" x="13" y="16.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="pve1-chassis-bar0" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1-chassis">
+          <mxGeometry as="geometry" x="27" y="17" width="15" height="3"/>
+        </mxCell>
+        <mxCell id="pve1-chassis-body1" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=6;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1-chassis">
+          <mxGeometry as="geometry" x="9" y="30" width="38" height="15"/>
+        </mxCell>
+        <mxCell id="pve1-chassis-light10" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1-chassis">
+          <mxGeometry as="geometry" x="13" y="35.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="pve1-chassis-bar1" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1-chassis">
+          <mxGeometry as="geometry" x="27" y="36" width="15" height="3"/>
+        </mxCell>
+        <mxCell id="pve1-id" value="pve1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=32;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="111" y="133" width="192" height="43"/>
+        </mxCell>
+        <mxCell id="pve1-device" value="Fujitsu Esprimo C720" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=19;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="112" y="174" width="280" height="33"/>
+        </mxCell>
+        <mxCell id="pve1-address" value="192.168.88.10" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="310" y="140" width="270" height="34"/>
+        </mxCell>
+        <mxCell id="pve1-bridge" value="vmbr0  /  onboard" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#007569;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="335" y="174" width="245" height="33"/>
+        </mxCell>
+        <mxCell id="pve1-line2" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="30" y="217" width="560" height="1"/>
+        </mxCell>
+        <mxCell id="pve1-spare" value="nic3   /   Spare" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=19;fontColor=#546B81;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="40" y="237" width="255" height="36"/>
+        </mxCell>
+        <mxCell id="pve1-sync" value="nic4   /   Sync" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#7241B7;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="304" y="237" width="276" height="36"/>
+        </mxCell>
+        <mxCell id="pve1-sync-port" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#7241B7;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="pve1">
+          <mxGeometry as="geometry" x="602" y="247" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="pve2" value="" style="group;html=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="936" y="633" width="620" height="306"/>
+        </mxCell>
+        <mxCell id="pve2-outline" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=28;strokeColor=#BDCDDB;strokeWidth=2;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="10" y="10" width="600" height="286"/>
+        </mxCell>
+        <mxCell id="b-wan-shade" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=18;strokeColor=none;strokeWidth=1;fillColor=#FEF1E2;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="416" y="28" width="170" height="75"/>
+        </mxCell>
+        <mxCell id="b-wan-nic" value="nic1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=23;fontColor=#B45812;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="418" y="34" width="166" height="30"/>
+        </mxCell>
+        <mxCell id="b-wan-role" value="OPNsense WAN" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#B45812;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="418" y="67" width="166" height="27"/>
+        </mxCell>
+        <mxCell id="b-wan" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#B45812;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="493" y="2" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="b-mgt-shade" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=18;strokeColor=none;strokeWidth=1;fillColor=#E6F5F1;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="216" y="28" width="170" height="75"/>
+        </mxCell>
+        <mxCell id="b-mgt-nic" value="nic0" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=23;fontColor=#007569;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="218" y="34" width="166" height="30"/>
+        </mxCell>
+        <mxCell id="b-mgt-role" value="Management" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#007569;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="218" y="67" width="166" height="27"/>
+        </mxCell>
+        <mxCell id="b-mgt" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#007569;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="293" y="2" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="b-lan-shade" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=18;strokeColor=none;strokeWidth=1;fillColor=#E8F0FE;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="22" y="28" width="170" height="75"/>
+        </mxCell>
+        <mxCell id="b-lan-nic" value="nic2" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=23;fontColor=#225CC5;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="24" y="34" width="166" height="30"/>
+        </mxCell>
+        <mxCell id="b-lan-role" value="OPNsense LAN" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#225CC5;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="24" y="67" width="166" height="27"/>
+        </mxCell>
+        <mxCell id="b-lan" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#225CC5;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="99" y="2" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="pve2-line1" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="30" y="122" width="560" height="1"/>
+        </mxCell>
+        <mxCell id="pve2-chassis" value="" style="group;html=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="38" y="143" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="pve2-chassis-tile" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=24;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2-chassis">
+          <mxGeometry as="geometry" x="0" y="0" width="56" height="56"/>
+        </mxCell>
+        <mxCell id="pve2-chassis-body0" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=6;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2-chassis">
+          <mxGeometry as="geometry" x="9" y="11" width="38" height="15"/>
+        </mxCell>
+        <mxCell id="pve2-chassis-light00" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2-chassis">
+          <mxGeometry as="geometry" x="13" y="16.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="pve2-chassis-bar0" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2-chassis">
+          <mxGeometry as="geometry" x="27" y="17" width="15" height="3"/>
+        </mxCell>
+        <mxCell id="pve2-chassis-body1" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=6;strokeColor=none;strokeWidth=1;fillColor=#FFFFFF;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2-chassis">
+          <mxGeometry as="geometry" x="9" y="30" width="38" height="15"/>
+        </mxCell>
+        <mxCell id="pve2-chassis-light10" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2-chassis">
+          <mxGeometry as="geometry" x="13" y="35.5" width="4" height="4"/>
+        </mxCell>
+        <mxCell id="pve2-chassis-bar1" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=2;strokeColor=none;strokeWidth=1;fillColor=#142D44;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2-chassis">
+          <mxGeometry as="geometry" x="27" y="36" width="15" height="3"/>
+        </mxCell>
+        <mxCell id="pve2-id" value="pve2" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=32;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="111" y="133" width="192" height="43"/>
+        </mxCell>
+        <mxCell id="pve2-device" value="Fujitsu Esprimo C720" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=19;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="112" y="174" width="280" height="33"/>
+        </mxCell>
+        <mxCell id="pve2-address" value="192.168.88.11" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=24;fontColor=#142D44;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="310" y="140" width="270" height="34"/>
+        </mxCell>
+        <mxCell id="pve2-bridge" value="vmbr0  /  onboard" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=18;fontColor=#007569;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="335" y="174" width="245" height="33"/>
+        </mxCell>
+        <mxCell id="pve2-line2" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="30" y="217" width="560" height="1"/>
+        </mxCell>
+        <mxCell id="pve2-spare" value="nic3   /   Spare" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=19;fontColor=#546B81;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="325" y="237" width="255" height="36"/>
+        </mxCell>
+        <mxCell id="pve2-sync" value="nic4   /   Sync" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#7241B7;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="40" y="237" width="276" height="36"/>
+        </mxCell>
+        <mxCell id="pve2-sync-port" value="" style="shape=ellipse;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=#FFFFFF;strokeWidth=2;fillColor=#7241B7;html=0;shadow=0;gradientColor=none;glass=0;perimeter=ellipsePerimeter;" vertex="1" parent="pve2">
+          <mxGeometry as="geometry" x="2" y="247" width="16" height="16"/>
+        </mxCell>
+        <mxCell id="direct" value="Direct cable" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=21;fontColor=#7241B7;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="663" y="845" width="274" height="35"/>
+        </mxCell>
+        <mxCell id="sync-tools" value="pfSync + XMLRPC planned" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=17;fontColor=#7241B7;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="660" y="895" width="280" height="31"/>
+        </mxCell>
+        <mxCell id="foot-rule" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;strokeColor=none;strokeWidth=1;fillColor=#D6E0E9;html=0;shadow=0;gradientColor=none;glass=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="963" width="1496" height="2"/>
+        </mxCell>
+        <mxCell id="foot-left" value="PORT ROLES" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=16;fontColor=#007569;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="983" width="777" height="28"/>
+        </mxCell>
+        <mxCell id="foot-left-info" value="nic0 is onboard. The four PCIe ports are nic1 through nic4." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="54" y="1015" width="765" height="30"/>
+        </mxCell>
+        <mxCell id="foot-right" value="PLANNED OPNSENSE FIREWALL PAIR" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=16;fontColor=#7241B7;fontStyle=1;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="842" y="983" width="690" height="28"/>
+        </mxCell>
+        <mxCell id="foot-right-info" value="CARP will manage shared WAN and LAN addresses. VLANs are planned." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fontFamily=Arial;fontSize=20;fontColor=#476079;fontStyle=0;rotatable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="842" y="1015" width="710" height="30"/>
+        </mxCell>
+        <mxCell id="upstream" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=4;startArrow=none;endArrow=none;endFill=1;endSize=9;" parent="1" source="modem-rj45" target="router-ether1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="lan-uplink" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#142D44;strokeWidth=4;startArrow=none;endArrow=none;endFill=1;endSize=9;" parent="1" source="router-ether2" target="hp-port-1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="pc-cable" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#476079;strokeWidth=4;startArrow=none;endArrow=none;endFill=1;endSize=9;" parent="1" source="hp-admin" target="admin-uplink">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="cable-a-wan" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#B45812;strokeWidth=4;startArrow=none;endArrow=none;endFill=1;endSize=9;dashed=1;dashPattern=4 3;" parent="1" source="router-end-a" target="a-wan">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="163" y="294"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cable-a-mgt" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#007569;strokeWidth=4;startArrow=none;endArrow=none;endFill=1;endSize=9;" parent="1" source="hp-a-mgt" target="a-mgt">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="cable-a-lan" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#225CC5;strokeWidth=4;startArrow=none;endArrow=none;endFill=1;endSize=9;" parent="1" source="hp-a-lan" target="a-lan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="cable-b-wan" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#B45812;strokeWidth=4;startArrow=none;endArrow=none;endFill=1;endSize=9;dashed=1;dashPattern=4 3;" parent="1" source="router-end-b" target="b-wan">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1437" y="294"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cable-b-mgt" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#007569;strokeWidth=4;startArrow=none;endArrow=none;endFill=1;endSize=9;" parent="1" source="hp-b-mgt" target="b-mgt">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="cable-b-lan" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#225CC5;strokeWidth=4;startArrow=none;endArrow=none;endFill=1;endSize=9;" parent="1" source="hp-b-lan" target="b-lan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="direct-sync" value="" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;orthogonalLoop=1;html=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#7241B7;strokeWidth=4;startArrow=none;endArrow=none;endFill=1;endSize=9;" parent="1" source="pve1-sync-port" target="pve2-sync-port">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

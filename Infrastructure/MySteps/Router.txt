@@ -112,3 +112,74 @@ After install I now have a better version
   installed-version: 6.49.24
      latest-version: 6.49.24
              status: System is already up to date
+--------------------
+DHCP Address Pool Review
+
+During my network configuration review, I discovered that my DHCP address pool overlaps with the static IP addresses of my infrastructure devices.
+
+Current DHCP range:
+192.168.88.2 - 192.168.88.254
+
+Potentially affected devices:
+192.168.88.2  - HP Switch
+192.168.88.10 - Proxmox 1
+192.168.88.11 - Proxmox 2
+
+Risk:
+Potential IP address conflicts resulting in connectivity issues and loss of management access.
+
+Commands used:
+/ip pool print
+/ip dhcp-server print
+
+Next step:
+Review existing DHCP leases and separate static
+and dynamically assigned IP address ranges.
+
+The DHCP Lease Verification - I checked whether the DHCP server had already assignedany of my statically configured infrastructure addresses
+
+Results:
+192.168.88.2  - 0 leases
+192.168.88.10 - 0 leases
+192.168.88.11 - 0 leases
+
+Command used: /ip dhcp-server lease print count-only where address=ip
+
+No matching DHCP leases were found.
+The address pool still overlaps with the static IP range.
+
+Next step:
+Separate dynamic and static IP address ranges.
+
+No collistion now print Everything
+
+Command: /ip dhcp-server lease print
+
+DHCP Address Pool Modification
+
+Previous configuration:
+192.168.88.2 - 192.168.88.254
+
+New configuration:
+192.168.88.100 - 192.168.88.254
+
+Objective:
+Prevent DHCP address allocation from overlapping
+with statically configured infrastructure devices.
+
+Implementation:
+/ip pool set [find name="dhcp_pool0"] ranges=192.168.88.100-192.168.88.254
+
+Verification:
+/ip pool print
+
+Test Results:
+- Gateway connectivity: PASS (4/4)
+- Internet connectivity: PASS (4/4)
+- DNS resolution: PASS
+- DHCP lease renewal: PASS
+
+Lessons learned:
+I forgot to enable Safe Mode before applying the configuration change.
+Although connectivity was maintained, I should consistently use Safe Mode when modifying network configurations.
+
